@@ -17,11 +17,12 @@ export default function Navbar() {
   }, []);
 
   const navLinks = [
-    { name: "About", href: "#about" },
-    { name: "Experience", href: "#experience" },
-    { name: "Skills", href: "#skills" },
-    { name: "Education", href: "#education" },
-    { name: "Contact", href: "#contact" },
+    { name: "Tentang", href: "#about" },
+    { name: "Pengalaman", href: "#experience" },
+    { name: "Keahlian", href: "#skills" },
+    { name: "Pendidikan", href: "#education" },
+    { name: "Kegiatan", href: "#activities" },
+    { name: "Kontak", href: "#contact" },
   ];
 
   return (
@@ -65,7 +66,7 @@ export default function Navbar() {
           >
             <a href="/Hendrik_Resume.pdf" download="Hendrik_Resume.pdf">
               <Download className="w-4 h-4 text-[#5BC0BE]" />
-              Download CV
+              Unduh CV
             </a>
           </Button>
         </div>
@@ -111,7 +112,7 @@ export default function Navbar() {
                   >
                     <a href="/Hendrik_Resume.pdf" download="Hendrik_Resume.pdf">
                       <Download className="w-5 h-5" />
-                      Download CV
+                      Unduh CV
                     </a>
                   </Button>
                 </SheetClose>

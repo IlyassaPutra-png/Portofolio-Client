@@ -160,7 +160,7 @@ export default function Hero() {
           <motion.div variants={itemVariants}>
             <span className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-bold bg-[#5BC0BE]/15 dark:bg-[#5BC0BE]/20 text-[#5BC0BE] border border-[#5BC0BE]/30 mb-8 shadow-sm backdrop-blur-md">
               <span className="w-2 h-2 rounded-full bg-[#5BC0BE] animate-pulse" />
-              Available for New Opportunities
+              Terbuka untuk Kesempatan Baru
             </span>
           </motion.div>
 
@@ -168,21 +168,21 @@ export default function Hero() {
             variants={itemVariants}
             className="text-4xl sm:text-5xl lg:text-6.5xl font-black tracking-tight text-[#1F2937] dark:text-zinc-50 leading-[1.05] mb-6"
           >
-            Hi, I am <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#3A506B] via-[#4a6382] to-[#5BC0BE] dark:from-[#5BC0BE] dark:via-[#83DFDD] dark:to-[#3A506B] font-extrabold select-none">Hendrik</span>
+            Hi, Saya <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#3A506B] via-[#4a6382] to-[#5BC0BE] dark:from-[#5BC0BE] dark:via-[#83DFDD] dark:to-[#3A506B] font-extrabold select-none">Hendrik</span>
           </motion.h1>
 
           <motion.h2
             variants={itemVariants}
             className="text-2xl sm:text-3xl font-extrabold text-[#3A506B] dark:text-zinc-300 mb-6 tracking-wide"
           >
-            Hospitality & Asisten Property
+            Administrasi, Komunikasi & Operasional
           </motion.h2>
 
           <motion.p
             variants={itemVariants}
             className="max-w-xl text-base sm:text-lg text-[#6B7280] dark:text-zinc-400 leading-relaxed mb-10 mx-auto lg:mx-0 font-medium"
           >
-            Hospitality and Asisten Property with experience managing multi property hospitality operations, occupancy performance, leasing activities, guest services, and property administration.
+            Seorang profesional yang terampil di bidang administrasi perkantoran, hubungan komunikasi, serta operasional properti. Memiliki pengalaman dalam mengelola layanan operasional, koordinasi tim harian, manajemen administrasi, dan kepemimpinan organisasi.
           </motion.p>
 
           <motion.div
@@ -195,7 +195,7 @@ export default function Hero() {
             >
               <a href="/Hendrik_Resume.pdf" download="Hendrik_Resume.pdf">
                 <Download className="w-5 h-5" />
-                Download Resume
+                Unduh CV
               </a>
             </Button>
 
@@ -206,7 +206,7 @@ export default function Hero() {
             >
               <a href="#contact">
                 <Mail className="w-5 h-5 text-[#5BC0BE]" />
-                Contact Me
+                Hubungi Saya
               </a>
             </Button>
           </motion.div>
@@ -218,15 +218,15 @@ export default function Hero() {
           >
             <div className="group cursor-default">
               <p className="text-3xl sm:text-4xl font-black text-[#3A506B] dark:text-[#5BC0BE] transition-transform group-hover:scale-105 inline-block origin-left duration-300">5+</p>
-              <p className="text-xs text-[#6B7280] dark:text-zinc-500 font-semibold mt-1.5">Properties Managed</p>
+              <p className="text-xs text-[#6B7280] dark:text-zinc-500 font-semibold mt-1.5">Properti Dikelola</p>
             </div>
             <div className="group cursor-default">
               <p className="text-3xl sm:text-4xl font-black text-[#3A506B] dark:text-[#5BC0BE] transition-transform group-hover:scale-105 inline-block origin-left duration-300">85%+</p>
-              <p className="text-xs text-[#6B7280] dark:text-zinc-500 font-semibold mt-1.5">Occupancy Rate</p>
+              <p className="text-xs text-[#6B7280] dark:text-zinc-500 font-semibold mt-1.5">Tingkat Hunian (Okupansi)</p>
             </div>
             <div className="group cursor-default">
               <p className="text-3xl sm:text-4xl font-black text-[#3A506B] dark:text-[#5BC0BE] transition-transform group-hover:scale-105 inline-block origin-left duration-300">17+</p>
-              <p className="text-xs text-[#6B7280] dark:text-zinc-500 font-semibold mt-1.5">Operational Staff</p>
+              <p className="text-xs text-[#6B7280] dark:text-zinc-500 font-semibold mt-1.5">Staf Operasional</p>
             </div>
           </motion.div>
         </motion.div>
@@ -257,7 +257,7 @@ export default function Hero() {
               />
             </div>
 
-            {/* Floating OTA Rating Badge (Hospitality Theme Element) */}
+            {/* Floating OTA Rating Badge */}
             <motion.div
               animate={{ y: [0, -10, 0] }}
               transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
@@ -267,12 +267,12 @@ export default function Hero() {
                 <Star className="w-5 h-5 fill-[#F4A261]" />
               </div>
               <div>
-                <p className="text-[10px] font-bold text-[#6B7280] dark:text-zinc-400 leading-none uppercase tracking-wider">OTA Rating</p>
-                <p className="text-xs font-black text-[#3A506B] dark:text-white mt-1">4.6 / 5.0 ★</p>
+                <p className="text-[10px] font-bold text-[#6B7280] dark:text-zinc-400 leading-none uppercase tracking-wider">Pendidikan</p>
+                <p className="text-xs font-black text-[#3A506B] dark:text-white mt-1">Universitas Terbuka</p>
               </div>
             </motion.div>
 
-            {/* Floating Occupancy Badge (Property Theme Element) */}
+            {/* Floating Occupancy Badge
             <motion.div
               animate={{ y: [0, 10, 0] }}
               transition={{ duration: 6, repeat: Infinity, ease: "easeInOut", delay: 1 }}
@@ -282,10 +282,10 @@ export default function Hero() {
                 <TrendingUp className="w-5 h-5" />
               </div>
               <div>
-                <p className="text-[10px] font-bold text-[#6B7280] dark:text-zinc-400 leading-none uppercase tracking-wider">Occupancy</p>
-                <p className="text-xs font-black text-[#3A506B] dark:text-white mt-1">85%+ Avg WOR</p>
+                <p className="text-[10px] font-bold text-[#6B7280] dark:text-zinc-400 leading-none uppercase tracking-wider">Umur</p>
+                <p className="text-xs font-black text-[#3A506B] dark:text-white mt-1">Rata-rata 85%+</p>
               </div>
-            </motion.div>
+            </motion.div> */}
 
             {/* Decorative small PMS badge */}
             <div className="absolute -bottom-4 -left-4 bg-white/90 dark:bg-zinc-900/90 backdrop-blur-md border border-gray-100 dark:border-zinc-800 p-4 rounded-2xl shadow-xl shadow-[#3A506B]/5 z-20 hidden sm:flex items-center gap-3 hover:scale-105 transition-all">
@@ -293,8 +293,8 @@ export default function Hero() {
                 <Home className="w-5 h-5" />
               </div>
               <div>
-                <p className="text-[11px] font-bold text-[#6B7280] dark:text-zinc-400 leading-none">PMS SYSTEM</p>
-                <p className="text-xs font-black text-[#3A506B] dark:text-white mt-1">Certified Professional</p>
+                <p className="text-[11px] font-bold text-[#6B7280] dark:text-zinc-400 leading-none">Domisili</p>
+                <p className="text-xs font-black text-[#3A506B] dark:text-white mt-1">Parakansalak, Sukabumi</p>
               </div>
             </div>
           </motion.div>

@@ -41,11 +41,12 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   const navLinks = [
-    { name: "Home", href: "#" },
-    { name: "About", href: "#about" },
-    { name: "Experience", href: "#experience" },
-    { name: "Skills", href: "#skills" },
-    { name: "Contact", href: "#contact" },
+    { name: "Beranda", href: "#" },
+    { name: "Tentang", href: "#about" },
+    { name: "Pengalaman", href: "#experience" },
+    { name: "Keahlian", href: "#skills" },
+    { name: "Kegiatan", href: "#activities" },
+    { name: "Kontak", href: "#contact" },
   ];
 
   const socialLinks = [
@@ -128,7 +129,7 @@ export default function Footer() {
               transition={{ duration: 0.5, delay: 0.1 }}
               className="text-sm text-white/60 dark:text-zinc-400 font-medium tracking-wide max-w-md leading-relaxed"
             >
-              Hospitality & Property Operations Professional
+              Profesional Administrasi, Komunikasi & Operasional
             </motion.p>
           </div>
 

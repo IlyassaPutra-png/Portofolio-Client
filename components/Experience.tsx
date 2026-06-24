@@ -13,13 +13,13 @@ export default function Experience() {
       color: "border-l-4 border-l-[#5BC0BE]",
       hoverClass: "hover:shadow-[#5BC0BE]/15 hover:border-[#5BC0BE]/40 dark:hover:border-[#5BC0BE]/30",
       points: [
-        "Support daily operational management across 5 hospitality properties.",
-        "Oversee operations for 94 daily-rental rooms and 18 monthly-rental rooms.",
-        "Supervise 17 operational staff across FO, Housekeeping, and operations.",
-        "Maintain occupancy performance above 85% weekly WOR across hybrid properties.",
-        "Manage procurement, inventory control, and asset administration.",
-        "Oversee leasing/marketing for 18 apartment units (surveys, onboarding).",
-        "Coordinate maintenance activities to ensure property readiness."
+        "Mendukung manajemen operasional harian di 5 properti hospitality.",
+        "Mengawasi operasional untuk 94 kamar sewa harian dan 18 kamar sewa bulanan.",
+        "Mengoordinasikan dan mengawasi 17 staf operasional di divisi Front Office, Housekeeping, dan operasional properti.",
+        "Menjaga performa tingkat hunian (occupancy rate) mingguan di atas 85% untuk unit hybrid.",
+        "Mengelola kegiatan pengadaan barang (procurement), kontrol inventaris, dan administrasi aset properti.",
+        "Mengoperasikan aktivitas pemasaran dan penyewaan untuk 18 unit apartemen.",
+        "Mengoordinasikan kegiatan pemeliharaan (maintenance) untuk memastikan kesiapan operasional properti harian."
       ]
     },
     {
@@ -29,24 +29,24 @@ export default function Experience() {
       color: "border-l-4 border-l-[#3A506B]",
       hoverClass: "hover:shadow-[#3A506B]/15 hover:border-[#3A506B]/40 dark:hover:border-[#3A506B]/30",
       points: [
-        "Assisted 30+ guests daily with reservations, check-in, and guest inquiries.",
-        "Managed 52+ reservation transactions daily with high operational accuracy.",
-        "Maintained property rating between 4.5–4.6 stars on key OTAs.",
-        "Managed guest records, reservation documentation, and reports via PMS.",
-        "Coordinated guest requests with housekeeping and operations teams."
+        "Melayani lebih dari 30 tamu setiap hari terkait reservasi, check-in, check-out, dan menjawab pertanyaan tamu.",
+        "Mengelola transaksi reservasi dan check-in harian dengan akurasi operasional tinggi.",
+        "Berkontribusi menjaga rating kepuasan properti di kisaran 4.5–4.6 bintang di platform OTA utama.",
+        "Mengelola data tamu, dokumentasi reservasi, dan laporan administratif menggunakan Property Management System (PMS).",
+        "Mengoordinasikan permintaan tamu dengan tim housekeeping dan operasional untuk pelayanan maksimal."
       ]
     },
     {
-      role: "Housekeeping Staff",
+      role: "Staf Housekeeping",
       company: "Behomy Cibinong Suite",
       period: "Jan 2024 – Dec 2024",
       color: "border-l-4 border-l-gray-400",
       hoverClass: "hover:shadow-gray-400/15 hover:border-gray-400/40 dark:hover:border-zinc-700/50",
       points: [
-        "Maintained guest rooms and public areas to hotel standards.",
-        "Prepared rooms, amenities, and facilities to ensure guest readiness.",
-        "Conducted room inspections and reported maintenance issues.",
-        "Supported overall guest comfort and cleanliness standards."
+        "Menjaga kebersihan kamar tamu dan area publik sesuai standar pelayanan hospitality.",
+        "Mempersiapkan kamar, amenities, dan fasilitas untuk memastikan kesiapan hunian bagi tamu.",
+        "Melakukan inspeksi kamar secara berkala dan melaporkan kendala pemeliharaan jika diperlukan.",
+        "Mendukung kenyamanan tamu secara keseluruhan melalui pemeliharaan kebersihan yang konsisten."
       ]
     },
     {
@@ -56,10 +56,10 @@ export default function Experience() {
       color: "border-l-4 border-l-[#F4A261]",
       hoverClass: "hover:shadow-[#F4A261]/15 hover:border-[#F4A261]/40 dark:hover:border-[#F4A261]/30",
       points: [
-        "Managed daily operations of a 7-room boarding house property.",
-        "Maintained approximately 60% occupancy through tenant support.",
-        "Handled tenant onboarding, check-in, and check-out processes.",
-        "Coordinated maintenance requests and ensured tenant comfort."
+        "Mengelola operasional harian properti rumah kos dengan kapasitas 7 kamar.",
+        "Menjaga tingkat hunian sekitar 60% melalui layanan bantuan penghuni dan pengawasan operasional.",
+        "Menangani proses onboarding penghuni kos, mulai dari check-in hingga check-out.",
+        "Mengoordinasikan permintaan pemeliharaan kamar dan memastikan kenyamanan para penghuni kos."
       ]
     }
   ];
@@ -150,14 +150,14 @@ export default function Experience() {
         {/* Header */}
         <div className="text-center md:text-left mb-16">
           <span className="text-xs font-black tracking-widest text-[#5BC0BE] uppercase mb-3 block">
-            Work History
+            Riwayat Pekerjaan
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1F2937] dark:text-zinc-50 tracking-tight leading-none">
-            Employment Record
+            Pengalaman Kerja
           </h2>
           <div className="h-1 w-12 bg-gradient-to-r from-[#5BC0BE] to-[#3A506B] rounded-full mt-4 mx-auto md:mx-0" />
           <p className="text-sm text-[#6B7280] dark:text-zinc-400 mt-5 max-w-xl font-medium leading-relaxed">
-            A comprehensive record of my operations management, hospitality services, and administrative career.
+            Catatan komprehensif mengenai kontribusi profesional saya di bidang pelayanan, administrasi, dan manajemen operasional.
           </p>
         </div>
 
@@ -208,7 +208,7 @@ export default function Experience() {
 
         {/* Mobile Swipe Hint */}
         <div className="flex justify-center items-center gap-2 mt-4 md:hidden text-xs text-[#9CA3AF] dark:text-zinc-500 font-bold uppercase tracking-wider">
-          <span>Swipe left to see more</span>
+          <span>Geser kiri untuk melihat lainnya</span>
           <span className="animate-bounce-horizontal">→</span>
         </div>
       </div>

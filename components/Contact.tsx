@@ -120,14 +120,14 @@ export default function Contact() {
         {/* Header */}
         <div className="text-center mb-16">
           <span className="text-xs font-black tracking-widest text-[#5BC0BE] uppercase mb-3 block">
-            Get In Touch
+            Hubungi Saya
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1F2937] dark:text-zinc-50 tracking-tight leading-none">
-            Contact Details 
+            Informasi Kontak
           </h2>
           <div className="h-1 w-12 bg-gradient-to-r from-[#5BC0BE] to-[#3A506B] rounded-full mt-4 mx-auto" />
           <p className="text-sm text-[#6B7280] dark:text-zinc-400 mt-5 max-w-xl mx-auto font-medium leading-relaxed">
-            Have an open opportunity, a project proposal, or simply want to connect? Drop a message below!
+            Memiliki peluang kerja, tawaran kolaborasi, atau sekadar ingin bertanya? Silakan kirimkan pesan Anda melalui formulir di bawah ini!
           </p>
         </div>
 
@@ -143,10 +143,10 @@ export default function Contact() {
           {/* Info Column */}
           <motion.div variants={itemVariants} className="lg:col-span-5 flex flex-col gap-8">
             <h3 className="font-extrabold text-xl text-[#3A506B] dark:text-zinc-100">
-              Let's build something great together
+              Mari membangun kolaborasi yang hebat
             </h3>
             <p className="text-sm text-[#6B7280] dark:text-zinc-400 leading-relaxed font-medium">
-              If you are looking for an operations expert to streamline property workflows, drive occupancy performance, or supervise guest relations, I would love to hear from you.
+              Jika Anda sedang mencari seorang profesional yang cakap di bidang administrasi, operasional pelayanan pelanggan, atau koordinasi program kerja tim, saya akan sangat senang untuk berdiskusi dengan Anda.
             </p>
 
             <div className="flex flex-col gap-6 mt-4">
@@ -161,7 +161,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <p className="text-[10px] text-[#9CA3AF] dark:text-zinc-500 font-bold uppercase tracking-wider">
-                    Email Address
+                    Alamat Email
                   </p>
                   <p className="text-sm sm:text-base font-extrabold text-[#3A506B] dark:text-zinc-200 mt-1">
                     hendrikptrstya@gmail.com
@@ -179,7 +179,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <p className="text-[10px] text-[#9CA3AF] dark:text-zinc-500 font-bold uppercase tracking-wider">
-                    Phone Number
+                    Nomor Telepon
                   </p>
                   <p className="text-sm sm:text-base font-extrabold text-[#3A506B] dark:text-zinc-200 mt-1">
                     +62 857-2384-5907
@@ -194,7 +194,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <p className="text-[10px] text-[#9CA3AF] dark:text-zinc-500 font-bold uppercase tracking-wider">
-                    Current Location
+                    Lokasi Saat Ini
                   </p>
                   <p className="text-sm sm:text-base font-extrabold text-[#3A506B] dark:text-zinc-200 mt-1">
                     Bogor, Indonesia
@@ -214,14 +214,14 @@ export default function Contact() {
               
               <div>
                 <label htmlFor="name" className="block text-[10px] font-bold text-[#3A506B] dark:text-zinc-400 uppercase tracking-wider mb-2">
-                  Your Name
+                  Nama Anda
                 </label>
                 <input
                   type="text"
                   id="name"
                   value={formState.name}
                   onChange={handleChange}
-                  placeholder="John Doe"
+                  placeholder="Nama Lengkap Anda"
                   required
                   className="w-full bg-white dark:bg-zinc-950 border border-gray-200 dark:border-zinc-800 rounded-xl px-4 py-3.5 text-sm outline-none focus:border-[#5BC0BE] dark:focus:border-[#5BC0BE] focus:ring-4 focus:ring-[#5BC0BE]/15 focus:shadow-[0_0_15px_rgba(91,192,190,0.15)] transition-all font-medium"
                 />
@@ -229,7 +229,7 @@ export default function Contact() {
 
               <div>
                 <label htmlFor="email" className="block text-[10px] font-bold text-[#3A506B] dark:text-zinc-400 uppercase tracking-wider mb-2">
-                  Email Address
+                  Alamat Email
                 </label>
                 <input
                   type="email"
@@ -244,14 +244,14 @@ export default function Contact() {
 
               <div>
                 <label htmlFor="message" className="block text-[10px] font-bold text-[#3A506B] dark:text-zinc-400 uppercase tracking-wider mb-2">
-                  Message
+                  Pesan
                 </label>
                 <textarea
                   id="message"
                   rows={5}
                   value={formState.message}
                   onChange={handleChange}
-                  placeholder="Hi Hendrik, we have an open vacancy for a Property Operations role..."
+                  placeholder="Halo Hendrik, saya tertarik dengan profil Anda untuk berkolaborasi..."
                   required
                   className="w-full bg-white dark:bg-zinc-950 border border-gray-200 dark:border-zinc-800 rounded-xl px-4 py-3.5 text-sm outline-none focus:border-[#5BC0BE] dark:focus:border-[#5BC0BE] focus:ring-4 focus:ring-[#5BC0BE]/15 focus:shadow-[0_0_15px_rgba(91,192,190,0.15)] transition-all resize-none font-medium"
                 />
@@ -268,7 +268,7 @@ export default function Contact() {
                       className="bg-emerald-500 text-white rounded-xl py-4 flex items-center justify-center gap-2 font-bold text-sm shadow-lg shadow-emerald-500/25"
                     >
                       <Check className="w-5 h-5 animate-bounce-horizontal" />
-                      Message Sent Successfully!
+                      Pesan Berhasil Dikirim!
                     </motion.div>
                   ) : (
                     <motion.div key="submit">
@@ -278,7 +278,7 @@ export default function Contact() {
                         className="w-full bg-[#3A506B] hover:bg-[#2c3d52] text-white font-bold py-6 rounded-xl flex items-center justify-center gap-2 cursor-pointer transition-all disabled:opacity-50 shadow-md shadow-[#3A506B]/15"
                       >
                         <Send className="w-4 h-4" />
-                        {isSubmitting ? "Sending..." : "Send Message"}
+                        {isSubmitting ? "Mengirim..." : "Kirim Pesan"}
                       </Button>
                     </motion.div>
                   )}

@@ -7,48 +7,48 @@ import { motion } from "framer-motion";
 export default function Skills() {
   const skillCategories = [
     {
-      title: "Hospitality & Property Operations",
-      description: "Managing properties, guest comfort, and occupancy rates.",
+      title: "Operasional & Pelayanan (Hospitality)",
+      description: "Pengelolaan operasional properti, kenyamanan tamu, serta optimalisasi hunian sewa harian dan bulanan.",
       icon: <Building2 className="w-6 h-6 text-[#5BC0BE]" />,
       colorClass: "bg-[#5BC0BE]/5 border-t-4 border-t-[#5BC0BE]",
       hoverClass: "hover:border-[#5BC0BE]/50 hover:shadow-[#5BC0BE]/10 dark:hover:shadow-[#5BC0BE]/5",
       skills: [
-        "Property Operations",
-        "Occupancy Management",
-        "Guest Relations",
-        "Property Inspection",
-        "Tenant Acquisition",
-        "Vendor Management"
+        "Operasional Properti",
+        "Manajemen Okupansi",
+        "Hubungan Pelanggan",
+        "Inspeksi Properti",
+        "Akuisisi Penyewa",
+        "Manajemen Vendor"
       ]
     },
     {
-      title: "Administration & Technology",
-      description: "Administrative task tracking and software packages.",
+      title: "Administrasi & Teknologi",
+      description: "Pencatatan tugas administratif secara terstruktur, manajemen aset, pengadaan, dan penguasaan perangkat lunak kantor.",
       icon: <Laptop className="w-6 h-6 text-[#3A506B]" />,
       colorClass: "bg-[#3A506B]/5 border-t-4 border-t-[#3A506B]",
       hoverClass: "hover:border-[#3A506B]/50 hover:shadow-[#3A506B]/10 dark:hover:shadow-[#3A506B]/5",
       skills: [
-        "Property Management Systems (PMS)",
+        "Sistem PMS (Property Management)",
         "Microsoft Excel",
         "Microsoft Word",
         "Google Workspace",
-        "Asset Administration",
-        "Procurement & Inventory"
+        "Administrasi Aset",
+        "Pengadaan & Inventarisasi"
       ]
     },
     {
-      title: "Professional Skills",
-      description: "Interpersonal communication and execution efficiency.",
+      title: "Keahlian Profesional & Interpersonal",
+      description: "Komunikasi efektif antar-pribadi, kepemimpinan tim, serta kemampuan pemecahan masalah (problem solving).",
       icon: <Award className="w-6 h-6 text-[#F4A261]" />,
       colorClass: "bg-[#F4A261]/5 border-t-4 border-t-[#F4A261]",
       hoverClass: "hover:border-[#F4A261]/50 hover:shadow-[#F4A261]/10 dark:hover:shadow-[#F4A261]/5",
       skills: [
-        "Team Coordination",
-        "Customer Service",
-        "Problem Solving",
-        "Communication",
-        "Lead Management",
-        "Leasing & Marketing"
+        "Koordinasi Tim",
+        "Pelayanan Pelanggan",
+        "Pemecahan Masalah",
+        "Komunikasi Efektif",
+        "Manajemen Prospek (Lead)",
+        "Penyewaan & Pemasaran"
       ]
     }
   ];
@@ -138,14 +138,14 @@ export default function Skills() {
         {/* Header */}
         <div className="text-center mb-16">
           <span className="text-xs font-black tracking-widest text-[#5BC0BE] uppercase mb-3 block">
-            Capabilities
+            Kemampuan & Keahlian
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1F2937] dark:text-zinc-50 tracking-tight leading-none">
-            Core Skills & Competencies
+            Keahlian Utama & Kompetensi
           </h2>
           <div className="h-1 w-12 bg-gradient-to-r from-[#5BC0BE] to-[#3A506B] rounded-full mt-4 mx-auto" />
           <p className="text-sm text-[#6B7280] dark:text-zinc-400 mt-5 max-w-xl mx-auto font-medium leading-relaxed">
-            A breakdown of my professional toolset, property operations management, and communication skills.
+            Rincian mengenai kompetensi profesional, kecakapan administratif, kemampuan komunikasi, dan keahlian operasional saya.
           </p>
         </div>
 

@@ -8,29 +8,29 @@ export default function EducationAndLeadership() {
   const education = [
     {
       institution: "Universitas Terbuka",
-      degree: "Bachelor of Communication Studies",
-      period: "2024 - Present",
-      gpa: "GPA: 3.44/4.00",
-      details: "Focusing on corporate communication, public relations, and public speaking. Applying communication theories to hospitality management and client relationship workflows."
+      degree: "S1 Ilmu Komunikasi",
+      period: "2024 - Sekarang",
+      gpa: "IPK: 3.44/4.00",
+      details: "Fokus pada komunikasi korporat, hubungan masyarakat, hubungan media, dan public speaking. Menerapkan teori komunikasi dalam alur kerja manajemen pelayanan dan pengelolaan hubungan dengan pelanggan."
     },
     {
       institution: "SMK Yasidik Parakansalak",
-      degree: "Office Administration (OTKP)",
+      degree: "Otomatisasi & Tata Kelola Perkantoran (OTKP)",
       period: "2020 – 2023",
       gpa: null,
-      details: "Learned essential organizational workflows, database management, archiving, scheduling, and administrative office operations."
+      details: "Mempelajari tata kelola administrasi perkantoran, manajemen arsip, pengelolaan basis data dokumen, korespondensi bisnis, dan manajemen operasional kantor."
     }
   ];
 
   const leadership = [
     {
-      role: "Vice Chairman",
-      org: "Communication Studies Student Association – Universitas Terbuka",
-      period: "March 2025 – Jan 2026",
+      role: "Wakil Ketua Himpunan",
+      org: "Himpunan Mahasiswa Ilmu Komunikasi (HIMA ILKOM) – Universitas Terbuka",
+      period: "Maret 2025 – Januari 2026",
       points: [
-        "Supported planning and execution of student development programs and organizational initiatives.",
-        "Coordinated communication between executive board members and event committees.",
-        "Assisted in organizing academic and student engagement activities to foster collaboration."
+        "Mendukung perencanaan dan pelaksanaan program pengembangan mahasiswa serta berbagai inisiatif organisasi.",
+        "Mengoordinasikan komunikasi internal antara anggota badan pengurus harian dengan panitia pelaksana acara.",
+        "Membantu menyelenggarakan kegiatan akademik dan kemahasiswaan guna mendorong keterlibatan serta kolaborasi aktif."
       ]
     }
   ];
@@ -123,7 +123,7 @@ export default function EducationAndLeadership() {
                 <GraduationCap className="w-5.5 h-5.5" />
               </div>
               <h2 className="text-2xl font-extrabold text-[#1F2937] dark:text-zinc-50 tracking-tight">
-                Education & Training
+                Pendidikan & Pelatihan
               </h2>
             </div>
 
@@ -174,7 +174,7 @@ export default function EducationAndLeadership() {
                   <Users className="w-5.5 h-5.5" />
                 </div>
                 <h2 className="text-2xl font-extrabold text-[#1F2937] dark:text-zinc-50 tracking-tight">
-                  Leadership & Activities
+                  Kepemimpinan & Organisasi
                 </h2>
               </motion.div>
 
@@ -213,7 +213,7 @@ export default function EducationAndLeadership() {
                   <Award className="w-5.5 h-5.5" />
                 </div>
                 <h2 className="text-xl font-bold text-[#1F2937] dark:text-zinc-100 tracking-tight">
-                  Certifications
+                  Sertifikasi
                 </h2>
               </div>
 
@@ -223,10 +223,10 @@ export default function EducationAndLeadership() {
                 </div>
                 <div>
                   <h4 className="font-extrabold text-[#3A506B] dark:text-zinc-200 text-sm">
-                    Staff FO & HK Training
+                    Pelatihan Staf FO & HK
                   </h4>
                   <p className="text-xs text-[#6B7280] dark:text-zinc-400 mt-1 font-semibold">
-                    PT Behomy Solusi Property • August 2025
+                    PT Behomy Solusi Property • Agustus 2025
                   </p>
                 </div>
               </div>
