@@ -6,6 +6,8 @@ import Experience from "@/components/Experience";
 import Skills from "@/components/Skills";
 import EducationAndLeadership from "@/components/EducationAndLeadership";
 import Activities from "@/components/Activities";
+import PropertArea from "@/components/PropertArea";
+import Organisasi from "@/components/Organisasi";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
@@ -22,7 +24,9 @@ export default function Home() {
         <Experience />
         <Skills />
         <EducationAndLeadership />
+        <PropertArea />
         <Activities />
+        <Organisasi />
         <Contact />
         <Footer />
       </main>

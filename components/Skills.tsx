@@ -16,8 +16,7 @@ export default function Skills() {
         "Operasional Properti",
         "Manajemen Okupansi",
         "Hubungan Pelanggan",
-        "Inspeksi Properti",
-        "Akuisisi Penyewa",
+        "Maintenance Properti",
         "Manajemen Vendor"
       ]
     },
@@ -47,8 +46,8 @@ export default function Skills() {
         "Pelayanan Pelanggan",
         "Pemecahan Masalah",
         "Komunikasi Efektif",
-        "Manajemen Prospek (Lead)",
-        "Penyewaan & Pemasaran"
+        "Leaderships",
+        "Marketting"
       ]
     }
   ];

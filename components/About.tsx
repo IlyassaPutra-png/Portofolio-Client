@@ -188,7 +188,7 @@ export default function About() {
                 variants={itemVariants}
                 className="text-[#6B7280] dark:text-zinc-400 leading-relaxed mb-8 text-base sm:text-lg font-medium"
               >
-                Saya adalah seorang profesional yang aktif memadukan latar belakang di bidang Administrasi Perkantoran, Ilmu Komunikasi, dan Manajemen Operasional Properti. Melalui perpaduan keterampilan administratif yang terstruktur, kompetensi komunikasi interpersonal yang kuat, serta pengalaman mengelola operasional harian properti, saya berkomitmen untuk mendukung efisiensi kerja tim dan memastikan pelayanan prima yang berorientasi pada kepuasan pelanggan.
+                Memiliki latar belakang di bidang Administrasi Perkantoran, Ilmu Komunikasi, dan Manajemen Operasional Properti. Melalui perpaduan keterampilan administratif yang terstruktur, kompetensi komunikasi interpersonal yang kuat, serta pengalaman membantu mengelola operasional harian properti, saya berkomitmen untuk mendukung efisiensi kerja tim dan hospitality yang berorientasi pada kepuasan pelanggan.
               </motion.p>
 
               {/* Education and details */}

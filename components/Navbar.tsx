@@ -19,9 +19,11 @@ export default function Navbar() {
   const navLinks = [
     { name: "Tentang", href: "#about" },
     { name: "Pengalaman", href: "#experience" },
+    { name: "Properti", href: "#property-area" },
     { name: "Keahlian", href: "#skills" },
     { name: "Pendidikan", href: "#education" },
     { name: "Kegiatan", href: "#activities" },
+    { name: "Organisasi", href: "#organisasi" },
     { name: "Kontak", href: "#contact" },
   ];
 

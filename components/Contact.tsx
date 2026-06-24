@@ -33,7 +33,6 @@ export default function Contact() {
 
       setTimeout(() => setIsSuccess(false), 4000);
     } catch {
-      // keep it simple: just stop loading; you can add UI error state later
     } finally {
       setIsSubmitting(false);
     }
@@ -236,7 +235,7 @@ export default function Contact() {
                   id="email"
                   value={formState.email}
                   onChange={handleChange}
-                  placeholder="johndoe@example.com"
+                  placeholder="abcd@example.com"
                   required
                   className="w-full bg-white dark:bg-zinc-950 border border-gray-200 dark:border-zinc-800 rounded-xl px-4 py-3.5 text-sm outline-none focus:border-[#5BC0BE] dark:focus:border-[#5BC0BE] focus:ring-4 focus:ring-[#5BC0BE]/15 focus:shadow-[0_0_15px_rgba(91,192,190,0.15)] transition-all font-medium"
                 />

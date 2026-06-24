@@ -30,6 +30,7 @@ export default function EducationAndLeadership() {
       points: [
         "Mendukung perencanaan dan pelaksanaan program pengembangan mahasiswa serta berbagai inisiatif organisasi.",
         "Mengoordinasikan komunikasi internal antara anggota badan pengurus harian dengan panitia pelaksana acara.",
+        "Membentuk badan pengurus harian Organisasi dan sekaligus ikut serta membuat Organisasi Kemahasiswaan di UT Bogor.",
         "Membantu menyelenggarakan kegiatan akademik dan kemahasiswaan guna mendorong keterlibatan serta kolaborasi aktif."
       ]
     }

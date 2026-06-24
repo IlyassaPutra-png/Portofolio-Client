@@ -16,28 +16,24 @@ export default function Activities() {
       description: "Terlibat aktif dalam program pelatihan operasional Front Office dan Housekeeping yang diselenggarakan oleh PT Behomy Solusi Property. Berhasil meraih penghargaan sebagai 'Karyawan Paling Aktif', membuktikan dedikasi tinggi, kedisiplinan, dan kemampuan adaptasi yang cepat dalam operasional pelayanan pelanggan.",
       image: "/1.svg",
       imagePosition: "object-[center_45%]",
-      badgeColor: "bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20",
     },
     {
-      title: "Wakil Ketua Umum & Ketua Pelaksana Meet Up HIMA ILKOM",
-      description: "Mengisi acara Meet Up Volume 1 Himpunan Mahasiswa Ilmu Komunikasi (HIMA ILKOM) Universitas Terbuka. Bertindak sebagai Ketua Pelaksana sekaligus Wakil Ketua Umum, memimpin perencanaan, memberikan sambutan resmi, serta arahan strategis guna menyelaraskan program kerja dan mempererat kolaborasi antar anggota.",
-      image: "/2.svg",
-      imagePosition: "object-[center_32%]",
-      badgeColor: "bg-blue-500/10 text-blue-600 dark:text-blue-400 border border-blue-500/20",
-    },
-    {
-      title: "Narasumber Sharing Sessions LDKS SMK Yasidik",
-      description: "Hadir sebagai narasumber utama dalam sharing session pada Latihan Dasar Kepemimpinan Siswa (LDKS) SMK Yasidik Parakansalak. Memberikan pembekalan materi mengenai kerja sama tim (teamwork) yang solid, komunikasi organisasi, dan motivasi kerja kepada sekitar 25 calon pengurus baru.",
-      image: "/3.svg",
+      title: "Master of Ceremonies (MC)",
+      description: "Dalam peran ini, saya bertanggung jawab menjaga alur acara tetap dinamis, menjembatani komunikasi antar pilar bisnis yang berbeda, serta membangun atmosfer yang suportif namun tetap formal sepanjang agenda evaluasi dan perencanaan strategis berlangsung. ",
+      image: "/6.svg",
       imagePosition: "object-[center_42%]",
-      badgeColor: "bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20",
     },
     {
-      title: "Narasumber Belajar Bersama Mahasiswa Baru UT Bogor",
-      description: "Menginisiasi dan menjadi narasumber aktif dalam kegiatan belajar bersama bagi mahasiswa baru Program Studi Ilmu Komunikasi Universitas Terbuka Bogor. Membagikan metode belajar efektif dan kiat adaptasi perkuliahan jarak jauh kepada lebih dari 80 mahasiswa baru yang hadir.",
-      image: "/4.svg",
-      imagePosition: "object-[center_40%]",
-      badgeColor: "bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border border-indigo-500/20",
+      title: "Take a lead project SOP",
+      description: "Di proyek ini, saya bertindak sebagai Project Lead yang bertanggung jawab penuh dalam merancang end-to-end pembuatan SOP komprehensif, mulai dari tahap inisiasi hingga siap diproduksi. Bekerja sama erat dengan digital agency PT Beyondcy Global, saya mengomandoi setiap fase krusial: memimpin kick-off meeting, merumuskan konsep kreatif.",
+      image: "/7.svg",
+      imagePosition: "object-[center_42%]",
+    },
+    {
+      title: "Komunikasi Korporasi & Kemitraan",
+      description: "Menjalin kerja sama dengan PR Diamond Land (Dave Apartment) dalam kegiatan pemasaran unit sewa bulanan dan koordinasi operasional. Membangun serta menjaga hubungan baik dengan tenant untuk meningkatkan kepercayaan dan kepuasan pelanggan. Menjadi penghubung antara perusahaan, manajemen apartemen, dan tenant guna mendukung kelancaran operasional dan pencapaian target hunian.",
+      image: "/11.svg",
+      imagePosition: "object-[center_42%]",
     }
   ];
 
@@ -125,7 +121,7 @@ export default function Activities() {
               Dokumentasi Aktivitas
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1F2937] dark:text-zinc-50 tracking-tight leading-none">
-              Kegiatan & Pengalaman Kerja Sama
+              Kegiatan Kerja
             </h2>
             <div className="h-1 w-12 bg-gradient-to-r from-[#5BC0BE] to-[#3A506B] rounded-full mt-4 mx-auto md:mx-0" />
           </div>
@@ -188,8 +184,6 @@ export default function Activities() {
                                       
                   {/* Dynamic Category Overlay */}
                   <div className="absolute top-4 left-4 z-20">
-                    <span className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold backdrop-blur-md ${act.badgeColor}`}>
-                    </span>
                   </div>
                 </div>
 

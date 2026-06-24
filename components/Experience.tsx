@@ -13,13 +13,13 @@ export default function Experience() {
       color: "border-l-4 border-l-[#5BC0BE]",
       hoverClass: "hover:shadow-[#5BC0BE]/15 hover:border-[#5BC0BE]/40 dark:hover:border-[#5BC0BE]/30",
       points: [
-        "Mendukung manajemen operasional harian di 5 properti hospitality.",
+        "Membantu mendukung manajemen operasional harian di 5 properti hospitality.",
         "Mengawasi operasional untuk 94 kamar sewa harian dan 18 kamar sewa bulanan.",
         "Mengoordinasikan dan mengawasi 17 staf operasional di divisi Front Office, Housekeeping, dan operasional properti.",
-        "Menjaga performa tingkat hunian (occupancy rate) mingguan di atas 85% untuk unit hybrid.",
+        "Membantu menjaga performa tingkat hunian (occupancy rate) mingguan di atas 85% untuk unit hybrid.",
         "Mengelola kegiatan pengadaan barang (procurement), kontrol inventaris, dan administrasi aset properti.",
         "Mengoperasikan aktivitas pemasaran dan penyewaan untuk 18 unit apartemen.",
-        "Mengoordinasikan kegiatan pemeliharaan (maintenance) untuk memastikan kesiapan operasional properti harian."
+        "Mengoordinasikan kegiatan pemeliharaan (maintenance) untuk memastikan kesiapan operasional properti harian dan bulanan."
       ]
     },
     {
@@ -31,7 +31,7 @@ export default function Experience() {
       points: [
         "Melayani lebih dari 30 tamu setiap hari terkait reservasi, check-in, check-out, dan menjawab pertanyaan tamu.",
         "Mengelola transaksi reservasi dan check-in harian dengan akurasi operasional tinggi.",
-        "Berkontribusi menjaga rating kepuasan properti di kisaran 4.5–4.6 bintang di platform OTA utama.",
+        "Berkontribusi menjaga rating kepuasan di google maps dan OTA",
         "Mengelola data tamu, dokumentasi reservasi, dan laporan administratif menggunakan Property Management System (PMS).",
         "Mengoordinasikan permintaan tamu dengan tim housekeeping dan operasional untuk pelayanan maksimal."
       ]
