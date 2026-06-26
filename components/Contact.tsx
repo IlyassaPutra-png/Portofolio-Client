@@ -163,7 +163,7 @@ export default function Contact() {
                     Email Address
                   </p>
                   <p className="text-sm sm:text-base font-extrabold text-[#3A506B] dark:text-zinc-200 mt-1">
-                    hendrikptrstya@gmail.com
+                    hendrikprasetya770@gmail.com
                   </p>
                 </div>
               </a>

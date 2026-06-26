@@ -40,7 +40,7 @@ export default function Footer() {
     {
       name: "Email",
       icon: Mail,
-      href: "mailto:hendrikptrstya@gmail.com",
+      href: "hendrikprasetya770@gmail.com",
     },
     {
       name: "TikTok",
