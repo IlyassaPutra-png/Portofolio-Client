@@ -188,7 +188,6 @@ export default function Organisasi() {
           </div>
         </div>
 
-        {/* Activities Slider Container */}
         <div className="relative -mx-6 px-6 md:mx-0 md:px-0">
           <motion.div
             ref={scrollContainerRef}
@@ -261,7 +260,6 @@ export default function Organisasi() {
             fill="url(#org-bottom-grad-2)"
           />
         </svg>
-        {/* Layer 3 */}
         <svg
           viewBox="0 0 1440 120"
           preserveAspectRatio="none"
@@ -270,7 +268,6 @@ export default function Organisasi() {
           <path d="M0,32 C240,70 480,100 720,100 C960,100 1200,70 1440,32 L1440,120 L0,120 Z"></path>
         </svg>
 
-        {/* Linear Gradients definitions */}
         <svg width="0" height="0" className="absolute">
           <defs>
             <linearGradient

@@ -65,11 +65,8 @@ export default function Contact() {
       id="contact" 
       className="relative py-28 pb-40 bg-gradient-to-b from-white via-[#F8FAFC] to-[#E0F2FE]/40 dark:from-zinc-900 dark:via-zinc-950 dark:to-[#08111c] overflow-hidden"
     >
-      {/* Decorative Gradient Glows (Lebih Hidup & Modern) */}
       <div className="absolute top-[40%] right-[-10%] w-[400px] h-[400px] rounded-full bg-gradient-to-tr from-[#5BC0BE]/15 to-[#3A506B]/15 blur-3xl -z-10 pointer-events-none" />
       <div className="absolute bottom-5 left-[-10%] w-[350px] h-[350px] rounded-full bg-gradient-to-br from-[#3A506B]/15 to-[#F4A261]/15 blur-3xl -z-10 pointer-events-none" />
-
-      {/* Modern Edge Shape - Left Margin (Tilted Dashed Square) */}
       <motion.div
         animate={{ rotate: 360, y: [0, 8, 0] }}
         transition={{ rotate: { duration: 24, repeat: Infinity, ease: "linear" }, y: { duration: 6, repeat: Infinity, ease: "easeInOut" } }}
@@ -79,8 +76,6 @@ export default function Contact() {
           <rect x="20" y="20" width="60" height="60" rx="10" stroke="currentColor" strokeWidth="2.5" strokeDasharray="5 5" />
         </svg>
       </motion.div>
-
-      {/* Modern Edge Shape - Right Margin (Floating Concentric Circles) */}
       <motion.div
         animate={{ scale: [0.95, 1.05, 0.95], y: [0, -10, 0] }}
         transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}
@@ -92,10 +87,7 @@ export default function Contact() {
         </svg>
       </motion.div>
 
-      {/* Decorative grid lines */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808005_1px,transparent_1px),linear-gradient(to_bottom,#80808005_1px,transparent_1px)] bg-[size:24px_24px] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_50%,#000_80%,transparent_100%)] -z-10" />
-
-      {/* Dotted Patterns */}
       <div className="absolute top-1/4 left-10 opacity-30 dark:opacity-15 pointer-events-none -z-10">
         <svg width="80" height="80" fill="currentColor" className="text-[#3A506B]">
           <pattern id="contact-dot-pattern" x="0" y="0" width="16" height="16" patternUnits="userSpaceOnUse">
@@ -104,8 +96,6 @@ export default function Contact() {
           <rect width="80" height="80" fill="url(#contact-dot-pattern)" />
         </svg>
       </div>
-
-      {/* Floating Outline Shape - Message Square */}
       <motion.div
         animate={{ y: [0, -12, 0], scale: [1, 1.05, 1] }}
         transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}
@@ -116,7 +106,6 @@ export default function Contact() {
 
       <div className="max-w-7xl mx-auto px-6 md:px-12 relative">
         
-        {/* Header */}
         <div className="text-center mb-16">
           <span className="text-xs font-black tracking-widest text-[#5BC0BE] uppercase mb-3 block">
             Contact Me
@@ -130,7 +119,6 @@ export default function Contact() {
           </p>
         </div>
 
-        {/* Form and info grid */}
         <motion.div 
           variants={containerVariants}
           initial="hidden"
@@ -139,7 +127,7 @@ export default function Contact() {
           className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start"
         >
           
-          {/* Info Column */}
+
           <motion.div variants={itemVariants} className="lg:col-span-5 flex flex-col gap-8">
             <h3 className="font-extrabold text-xl text-[#3A506B] dark:text-zinc-100">
               Let's build a great collaboration
@@ -150,7 +138,6 @@ export default function Contact() {
 
             <div className="flex flex-col gap-6 mt-4">
               
-              {/* Email */}
               <a
                 href="mailto:hendrikptrstya@gmail.com"
                 className="flex items-center gap-4 p-5 rounded-2xl bg-white dark:bg-zinc-900 border border-gray-150 dark:border-zinc-850 hover:border-[#5BC0BE]/30 hover:shadow-md hover:shadow-[#5BC0BE]/5 hover:scale-[1.01] transition-all group"
@@ -168,7 +155,6 @@ export default function Contact() {
                 </div>
               </a>
 
-              {/* Phone */}
               <a
                 href="tel:+6285723845907"
                 className="flex items-center gap-4 p-5 rounded-2xl bg-white dark:bg-zinc-900 border border-gray-150 dark:border-zinc-850 hover:border-[#5BC0BE]/30 hover:shadow-md hover:shadow-[#5BC0BE]/5 hover:scale-[1.01] transition-all group"
@@ -185,8 +171,6 @@ export default function Contact() {
                   </p>
                 </div>
               </a>
-
-              {/* Location */}
               <div className="flex items-center gap-4 p-5 rounded-2xl bg-white dark:bg-zinc-900 border border-gray-150 dark:border-zinc-850">
                 <div className="w-12 h-12 rounded-xl bg-[#5BC0BE]/10 flex items-center justify-center text-[#5BC0BE] shrink-0">
                   <MapPin className="w-5 h-5" />
@@ -204,7 +188,6 @@ export default function Contact() {
             </div>
           </motion.div>
 
-          {/* Form Column */}
           <motion.div 
             variants={itemVariants} 
             className="lg:col-span-7 bg-[#FAFAFA] dark:bg-zinc-900/40 backdrop-blur-sm border border-gray-150 dark:border-zinc-800 rounded-3xl p-6 sm:p-8 shadow-sm hover:shadow-md hover:border-gray-200 dark:hover:border-zinc-800/80 transition-all duration-300"

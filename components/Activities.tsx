@@ -63,7 +63,6 @@ export default function Activities() {
   const scroll = (direction: "left" | "right") => {
     if (scrollContainerRef.current) {
       const { scrollLeft, clientWidth } = scrollContainerRef.current;
-      // Scroll by 85% of clientWidth for smooth pagination
       const scrollAmount = clientWidth * 0.85;
       scrollContainerRef.current.scrollTo({
         left: direction === "left" ? scrollLeft - scrollAmount : scrollLeft + scrollAmount,
@@ -110,14 +109,10 @@ export default function Activities() {
       id="activities" 
       className="relative py-28 pb-40 bg-gradient-to-b from-[#F1F5F9]/50 via-[#F8FAFC] to-white dark:from-[#07111a] dark:via-zinc-950 dark:to-zinc-900 border-b border-gray-100 dark:border-zinc-900/60 overflow-hidden"
     >
-      {/* Decorative Grid Pattern */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808005_1px,transparent_1px),linear-gradient(to_bottom,#80808005_1px,transparent_1px)] bg-[size:30px_30px] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_50%,#000_80%,transparent_100%)] -z-10" />
 
-      {/* Decorative Background Blur Orbs */}
       <div className="absolute top-[20%] right-[-15%] w-[450px] h-[450px] rounded-full bg-gradient-to-br from-[#5BC0BE]/15 to-[#3A506B]/15 blur-3xl -z-10 pointer-events-none" />
       <div className="absolute bottom-[20%] left-[-15%] w-[400px] h-[400px] rounded-full bg-gradient-to-tr from-[#3A506B]/15 to-[#F4A261]/15 blur-3xl -z-10 pointer-events-none" />
-
-      {/* Dotted Patterns */}
       <div className="absolute top-12 left-[10%] opacity-30 dark:opacity-15 pointer-events-none -z-10">
         <svg width="100" height="100" fill="currentColor" className="text-[#5BC0BE]">
           <pattern id="act-dot-pattern" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
@@ -129,7 +124,6 @@ export default function Activities() {
 
       <div className="max-w-7xl mx-auto px-6 md:px-12 relative">
         
-        {/* Header with Navigation Arrows */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16">
           <div className="text-center md:text-left">
             <span className="text-xs font-black tracking-widest text-[#5BC0BE] uppercase mb-3 block">
@@ -141,7 +135,6 @@ export default function Activities() {
             <div className="h-1 w-12 bg-gradient-to-r from-[#5BC0BE] to-[#3A506B] rounded-full mt-4 mx-auto md:mx-0" />
           </div>
 
-          {/* Navigation Arrows for Medium/Large Screens */}
           <div className="hidden md:flex items-center gap-3 mt-6 md:mt-0 select-none">
             <button
               onClick={() => scroll("left")}
@@ -170,7 +163,6 @@ export default function Activities() {
           </div>
         </div>
 
-        {/* Activities Slider Container */}
         <div className="relative -mx-6 px-6 md:mx-0 md:px-0">
           <motion.div 
             ref={scrollContainerRef}
@@ -187,7 +179,6 @@ export default function Activities() {
                 variants={cardVariants}
                 className="shrink-0 w-[85vw] sm:w-[500px] md:w-[calc(50%-16px)] lg:w-[calc(33.333%-22px)] snap-start flex flex-col bg-white dark:bg-zinc-900/80 backdrop-blur-sm rounded-3xl overflow-hidden border border-gray-150 dark:border-zinc-800 shadow-sm hover:shadow-xl hover:border-[#5BC0BE]/30 dark:hover:border-[#5BC0BE]/20 hover:-translate-y-1.5 transition-all duration-300 group"
               >
-                {/* Image Container */}
                 {act.link ? (
                   <a
                     href={act.link}
@@ -235,7 +226,6 @@ export default function Activities() {
                     {act.description}
                   </p>
                   
-                  {/* Bottom indicator */}
                   <div className="flex items-center gap-2 text-xs font-extrabold text-[#3A506B] dark:text-[#5BC0BE] uppercase tracking-wider group-hover:gap-3 transition-all duration-300 mt-auto">
                     {act.link ? (
                       <a
@@ -249,8 +239,6 @@ export default function Activities() {
                       </a>
                     ) : (
                       <>
-                        {/* <span>Kontribusi & Keterlibatan</span> */}
-                        {/* <ArrowRight className="w-4 h-4" /> */}
                       </>
                     )}
                   </div>
@@ -259,36 +247,28 @@ export default function Activities() {
             ))}
           </motion.div>
         </div>
-
-        {/* Mobile / Tablet Swipe Hint */}
         <div className="flex justify-center items-center gap-2 mt-4 md:hidden text-xs text-[#9CA3AF] dark:text-zinc-500 font-bold uppercase tracking-wider">
           <span>Swipe left to see more</span>
           <span className="animate-bounce-horizontal">→</span>
         </div>
       </div>
 
-      {/* Wave Dividers at the Bottom */}
       <div className="absolute bottom-0 left-0 right-0 w-full overflow-hidden leading-[0] pointer-events-none select-none z-20">
-        {/* Layer 1 */}
         <svg viewBox="0 0 1440 120" preserveAspectRatio="none" className="relative block w-full h-[60px] md:h-[95px] opacity-25 dark:opacity-30">
           <path
             d="M0,32 C240,70 480,100 720,100 C960,100 1200,70 1440,32 L1440,120 L0,120 Z"
             fill="url(#act-bottom-grad-1)"
           />
         </svg>
-        {/* Layer 2 */}
         <svg viewBox="0 0 1440 120" preserveAspectRatio="none" className="relative block w-full h-[50px] md:h-[80px] -mt-[45px] md:-mt-[70px] opacity-20 dark:opacity-25">
           <path
             d="M0,45 C200,75 440,95 720,95 C1000,95 1240,75 1440,45 L1440,120 L0,120 Z"
             fill="url(#act-bottom-grad-2)"
           />
         </svg>
-        {/* Layer 3 */}
         <svg viewBox="0 0 1440 120" preserveAspectRatio="none" className="relative block w-full h-[40px] md:h-[70px] -mt-[35px] md:-mt-[60px] text-white dark:text-zinc-900 fill-current">
           <path d="M0,32 C240,70 480,100 720,100 C960,100 1200,70 1440,32 L1440,120 L0,120 Z"></path>
         </svg>
-
-        {/* Linear Gradients definitions */}
         <svg width="0" height="0" className="absolute">
           <defs>
             <linearGradient id="act-bottom-grad-1" x1="0%" y1="0%" x2="100%" y2="0%">

@@ -59,11 +59,9 @@ export default function EducationAndLeadership() {
       id="education" 
       className="relative py-28 pb-40 bg-gradient-to-b from-[#FAFAFA] via-[#F8FAFC] to-[#F1F5F9]/50 dark:from-[#0b0b0b] dark:via-zinc-950 dark:to-[#07111a] border-b border-gray-100 dark:border-zinc-900/60 overflow-hidden"
     >
-      {/* Background Decorative Blur Orbs (Lebih Hidup & Modern) */}
       <div className="absolute top-[20%] left-[-15%] w-[450px] h-[450px] rounded-full bg-gradient-to-br from-[#5BC0BE]/15 to-[#3A506B]/15 blur-3xl -z-10 pointer-events-none" />
       <div className="absolute bottom-[20%] right-[-10%] w-[350px] h-[350px] rounded-full bg-gradient-to-tr from-[#3A506B]/15 to-[#F4A261]/15 blur-3xl -z-10 pointer-events-none" />
 
-      {/* Modern Edge Shape - Left Margin (Tilted Intersecting Squares) */}
       <motion.div
         animate={{ y: [0, 10, 0], rotate: [0, 8, 0] }}
         transition={{ duration: 6.8, repeat: Infinity, ease: "easeInOut" }}
@@ -75,7 +73,6 @@ export default function EducationAndLeadership() {
         </svg>
       </motion.div>
 
-      {/* Modern Edge Shape - Right Margin (Dashed Outline Wheel) */}
       <motion.div
         animate={{ rotate: -360, y: [0, -10, 0] }}
         transition={{ rotate: { duration: 32, repeat: Infinity, ease: "linear" }, y: { duration: 7.5, repeat: Infinity, ease: "easeInOut" } }}
@@ -87,10 +84,8 @@ export default function EducationAndLeadership() {
         </svg>
       </motion.div>
 
-      {/* Decorative grid lines */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808005_1px,transparent_1px),linear-gradient(to_bottom,#80808005_1px,transparent_1px)] bg-[size:32px_32px] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_50%,#000_80%,transparent_100%)] -z-10" />
 
-      {/* Dotted Patterns */}
       <div className="absolute top-1/4 left-8 opacity-30 dark:opacity-15 pointer-events-none -z-10">
         <svg width="80" height="120" fill="currentColor" className="text-[#3A506B]">
           <pattern id="edu-dot-pattern" x="0" y="0" width="18" height="18" patternUnits="userSpaceOnUse">
@@ -100,7 +95,6 @@ export default function EducationAndLeadership() {
         </svg>
       </div>
 
-      {/* Floating Outline Shape - Bookmark */}
       <motion.div
         animate={{ y: [0, 12, 0], rotate: [0, 10, 0] }}
         transition={{ duration: 7.5, repeat: Infinity, ease: "easeInOut" }}
@@ -112,7 +106,6 @@ export default function EducationAndLeadership() {
       <div className="max-w-7xl mx-auto px-6 md:px-12 relative">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-20">
           
-          {/* Education Column */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -131,7 +124,6 @@ export default function EducationAndLeadership() {
             <div className="space-y-8 relative before:absolute before:top-2 before:bottom-2 before:left-[19px] before:w-[2px] before:bg-gradient-to-b before:from-[#5BC0BE] before:via-[#3A506B] before:to-gray-200 dark:before:to-zinc-800">
               {education.map((edu, idx) => (
                 <div key={idx} className="relative pl-12">
-                   {/* Glowing Timeline Dot */}
                   <div className="absolute left-[10px] top-1.5 w-5 h-5 rounded-full border-4 border-white dark:border-zinc-900 bg-[#5BC0BE] shadow-sm z-10">
                     <span className="absolute -inset-1 rounded-full bg-[#5BC0BE] animate-ping opacity-25" />
                   </div>
@@ -161,7 +153,6 @@ export default function EducationAndLeadership() {
             </div>
           </motion.div>
 
-          {/* Leadership & Certifications Column */}
           <motion.div
             variants={containerVariants}
             initial="hidden"
@@ -207,7 +198,6 @@ export default function EducationAndLeadership() {
               ))}
             </div>
 
-            {/* Certifications Block */}
             <motion.div variants={itemVariants} className="mt-auto pt-4">
               <div className="flex items-center gap-3 mb-6">
                 <div className="w-10 h-10 rounded-xl bg-[#F4A261]/10 flex items-center justify-center text-[#F4A261] border border-[#F4A261]/25 shadow-sm">
@@ -237,29 +227,23 @@ export default function EducationAndLeadership() {
 
         </div>
       </div>
-
-      {/* Wave Dividers at the Bottom (Lengkungan Pembatas Halaman Premium & Berwarna Multi-Layer) */}
       <div className="absolute bottom-0 left-0 right-0 w-full overflow-hidden leading-[0] pointer-events-none select-none z-20">
-        {/* Layer 1: Peach-Teal Gradient Wave (Deep Background) */}
         <svg viewBox="0 0 1440 120" preserveAspectRatio="none" className="relative block w-full h-[60px] md:h-[95px] opacity-25 dark:opacity-30">
           <path
             d="M0,96L120,85.3C240,75,480,53,720,53C960,53,1200,75,1320,85.3L1440,96L1440,120L1320,120C1200,120,960,120,720,120C480,120,240,120,120,120L0,120Z"
             fill="url(#edu-bottom-grad-1)"
           />
         </svg>
-        {/* Layer 2: Blue-Teal Gradient Wave (Middle Accent) */}
         <svg viewBox="0 0 1440 120" preserveAspectRatio="none" className="relative block w-full h-[50px] md:h-[80px] -mt-[45px] md:-mt-[70px] opacity-20 dark:opacity-25">
           <path
             d="M0,70L120,65C240,60,480,50,720,55C960,60,1200,80,1320,85L1440,90L1440,120L1320,120C1200,120,960,120,720,120C480,120,240,120,120,120L0,120Z"
             fill="url(#edu-bottom-grad-2)"
           />
         </svg>
-        {/* Layer 3: Solid Wave blending into next (Contact) section */}
         <svg viewBox="0 0 1440 120" preserveAspectRatio="none" className="relative block w-full h-[40px] md:h-[70px] -mt-[35px] md:-mt-[60px] text-white dark:text-zinc-900 fill-current">
           <path d="M0,96L120,85.3C240,75,480,53,720,53C960,53,1200,75,1320,85.3L1440,96L1440,120L1320,120C1200,120,960,120,720,120C480,120,240,120,120,120L0,120Z"></path>
         </svg>
 
-        {/* Linear Gradients definitions */}
         <svg width="0" height="0" className="absolute">
           <defs>
             <linearGradient id="edu-bottom-grad-1" x1="0%" y1="0%" x2="100%" y2="0%">

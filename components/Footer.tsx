@@ -5,10 +5,8 @@ import { Mail } from "lucide-react";
 import { FaTiktok } from "react-icons/fa6";
 import { motion } from "framer-motion";
 
-// Custom SVG components for brand icons
-
-
 const InstagramIcon = (props: React.SVGProps<SVGSVGElement>) => (
+
   <svg
     viewBox="0 0 24 24"
     fill="none"
@@ -57,8 +55,10 @@ export default function Footer() {
   return (
     <footer className="relative bg-[#3A506B] dark:bg-zinc-950 text-white overflow-hidden pt-28 pb-16 px-6 md:px-12 border-t border-white/5 dark:border-zinc-800/40">
       
-      {/* Curved Dividers at the Top of Footer (Premium & Berwarna Multi-Layer) */}
+
+      
       <div className="absolute top-0 left-0 right-0 w-full overflow-hidden leading-[0] pointer-events-none select-none z-10 -mt-[45px] md:-mt-[85px]">
+
         {/* Layer 1: Peach-Teal Gradient Wave (Deep Background) */}
         <svg viewBox="0 0 1440 120" preserveAspectRatio="none" className="relative block w-full h-[65px] md:h-[110px] opacity-25 dark:opacity-30">
           <path

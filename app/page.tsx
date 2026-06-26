@@ -14,10 +14,8 @@ import Footer from "@/components/Footer";
 export default function Home() {
   return (
     <div className="flex flex-col min-h-screen bg-white dark:bg-zinc-950 font-sans selection:bg-[#5BC0BE]/20 selection:text-[#5BC0BE]">
-      {/* Navigation */}
       <Navbar />
 
-      {/* Main Content Sections */}
       <main className="flex-1">
         <Hero />
         <About />
