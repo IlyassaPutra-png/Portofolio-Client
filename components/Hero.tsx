@@ -233,18 +233,18 @@ export default function Hero() {
           {/* Languages Section */}
           <motion.div
             variants={itemVariants}
-            className="flex flex-wrap items-center gap-3 mt-6 pt-6 border-t border-gray-200/60 dark:border-zinc-800/80 max-w-lg mx-auto lg:mx-0"
+            className="flex items-center gap-1.5 sm:gap-3 mt-6 pt-6 border-t border-gray-200/60 dark:border-zinc-800/80 max-w-lg mx-auto lg:mx-0 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
           >
-            <div className="flex items-center gap-2 text-xs font-bold text-[#6B7280] dark:text-zinc-500 uppercase tracking-wider mr-1">
-              <Languages className="w-4 h-4 text-[#5BC0BE]" />
+            <div className="flex items-center gap-1 sm:gap-2 text-[10px] sm:text-xs font-bold text-[#6B7280] dark:text-zinc-500 uppercase tracking-wider shrink-0">
+              <Languages className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#5BC0BE]" />
               <span>language:</span>
             </div>
-            <div className="inline-flex items-center text-xs font-bold px-3 py-1.5 rounded-lg bg-gray-50 text-[#3A506B] border border-gray-100 dark:bg-zinc-900/60 dark:text-zinc-300 dark:border-zinc-800 hover:border-[#5BC0BE] hover:text-[#5BC0BE] dark:hover:text-[#5BC0BE] hover:scale-105 transition-all duration-200 cursor-default shadow-sm gap-1.5">
-              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+            <div className="inline-flex items-center text-[10px] sm:text-xs font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg bg-gray-50 text-[#3A506B] border border-gray-100 dark:bg-zinc-900/60 dark:text-zinc-300 dark:border-zinc-800 hover:border-[#5BC0BE] hover:text-[#5BC0BE] dark:hover:text-[#5BC0BE] hover:scale-105 transition-all duration-200 cursor-default shadow-sm gap-1 sm:gap-1.5 shrink-0">
+              <span className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-emerald-500 animate-pulse" />
               <span>Indonesia (Active)</span>
             </div>
-            <div className="inline-flex items-center text-xs font-bold px-3 py-1.5 rounded-lg bg-gray-50 text-[#3A506B] border border-gray-100 dark:bg-zinc-900/60 dark:text-zinc-300 dark:border-zinc-800 hover:border-[#5BC0BE] hover:text-[#5BC0BE] dark:hover:text-[#5BC0BE] hover:scale-105 transition-all duration-200 cursor-default shadow-sm gap-1.5">
-              <span className="w-2 h-2 rounded-full bg-amber-500" />
+            <div className="inline-flex items-center text-[10px] sm:text-xs font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg bg-gray-50 text-[#3A506B] border border-gray-100 dark:bg-zinc-900/60 dark:text-zinc-300 dark:border-zinc-800 hover:border-[#5BC0BE] hover:text-[#5BC0BE] dark:hover:text-[#5BC0BE] hover:scale-105 transition-all duration-200 cursor-default shadow-sm gap-1 sm:gap-1.5 shrink-0">
+              <span className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-amber-500" />
               <span>English (Passive)</span>
             </div>
           </motion.div>

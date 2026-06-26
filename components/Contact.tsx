@@ -158,11 +158,11 @@ export default function Contact() {
                 <div className="w-12 h-12 rounded-xl bg-[#5BC0BE]/10 flex items-center justify-center text-[#5BC0BE] shrink-0 group-hover:bg-[#5BC0BE] group-hover:text-white transition-colors duration-300">
                   <Mail className="w-5 h-5" />
                 </div>
-                <div>
+                <div className="min-w-0">
                   <p className="text-[10px] text-[#9CA3AF] dark:text-zinc-500 font-bold uppercase tracking-wider">
                     Email Address
                   </p>
-                  <p className="text-sm sm:text-base font-extrabold text-[#3A506B] dark:text-zinc-200 mt-1">
+                  <p className="text-xs sm:text-base font-extrabold text-[#3A506B] dark:text-zinc-200 mt-1 break-all">
                     hendrikprasetya770@gmail.com
                   </p>
                 </div>
@@ -176,7 +176,7 @@ export default function Contact() {
                 <div className="w-12 h-12 rounded-xl bg-[#5BC0BE]/10 flex items-center justify-center text-[#5BC0BE] shrink-0 group-hover:bg-[#5BC0BE] group-hover:text-white transition-colors duration-300">
                   <Phone className="w-5 h-5" />
                 </div>
-                <div>
+                <div className="min-w-0">
                   <p className="text-[10px] text-[#9CA3AF] dark:text-zinc-500 font-bold uppercase tracking-wider">
                     Phone Number
                   </p>
@@ -191,7 +191,7 @@ export default function Contact() {
                 <div className="w-12 h-12 rounded-xl bg-[#5BC0BE]/10 flex items-center justify-center text-[#5BC0BE] shrink-0">
                   <MapPin className="w-5 h-5" />
                 </div>
-                <div>
+                <div className="min-w-0">
                   <p className="text-[10px] text-[#9CA3AF] dark:text-zinc-500 font-bold uppercase tracking-wider">
                     Current Location
                   </p>
