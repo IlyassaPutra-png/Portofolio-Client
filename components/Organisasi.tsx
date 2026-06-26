@@ -15,44 +15,44 @@ export default function Organisasi() {
 
   const activities = [
     {
-      title: "Wakil Ketua Umum & Ketua Pelaksana Meet Up HIMA ILKOM",
+      title: "Vice Chairman & Chairman of HIMA ILKOM Meet Up",
       description:
-        "Mengisi acara Meet Up Volume 1 Himpunan Mahasiswa Ilmu Komunikasi (HIMA ILKOM) Universitas Terbuka. Bertindak sebagai Ketua Pelaksana sekaligus Wakil Ketua Umum, memimpin perencanaan, memberikan sambutan resmi, serta arahan strategis guna menyelaraskan program kerja dan mempererat kolaborasi antar anggota.",
+        "Presented at Meet Up Volume 1 of the Communication Science Student Association (HIMA ILKOM) of Universitas Terbuka. Acted as both Event Chairman and Vice Chairman, leading planning, delivering official remarks, and providing strategic direction to align program activities and strengthen collaboration among members.",
       image: "/2.svg",
       imagePosition: "object-[center_32%]",
     },
     {
-      title: "Narasumber Sharing Sessions LDKS SMK Yasidik",
+      title: "Speaker at LDKS SMK Yasidik Sharing Sessions",
       description:
-        "Hadir sebagai narasumber utama dalam sharing session pada Latihan Dasar Kepemimpinan Siswa (LDKS) SMK Yasidik Parakansalak. Memberikan pembekalan materi mengenai kerja sama tim (teamwork) yang solid, komunikasi organisasi, dan motivasi kerja kepada sekitar 25 calon pengurus baru.",
+        "Presented as the keynote speaker in a sharing session at the Student Leadership Basic Training (LDKS) for SMK Yasidik Parakansalak. Provided training material on solid teamwork, organizational communication, and work motivation to approximately 25 prospective new committee members.",
       image: "/3.svg",
       imagePosition: "object-[center_42%]",
     },
     {
-      title: "Santunan Anak Yatim & Dhuafa",
+      title: "Charity for Orphans & Underprivileged",
       description:
-        "Menginisiasi dan mengoordinasikan kegiatan sosial santunan anak yatim & dhuafa sebagai wujud nyata kepedulian sosial. Mengelola penggalangan dana, logistik acara, serta penyaluran bantuan langsung kepada penerima manfaat guna membantu meringankan beban sesama.",
+        "Initiated and coordinated social charity activities for orphans and underprivileged communities as a practical demonstration of social care. Managed fundraising, event logistics, and direct distribution of aid to beneficiaries to help alleviate their burdens.",
       image: "/8.svg",
       imagePosition: "object-[center_42%]",
     },
     {
-      title: "Meet Up Ilkom 1.0",
+      title: "Communication Science Meet Up 1.0",
       description:
-        "Berpartisipasi sebagai panitia dalam kegiatan Meet Up Perdana Mahasiswa Ilmu Komunikasi Universitas Terbuka Bogor yang mempertemukan mahasiswa dari berbagai daerah sebagai sarana membangun jejaring, kolaborasi, dan komunikasi antar mahasiswa.",
+        "Participated as a committee member in the Inaugural Meet Up of Communication Science Students at Universitas Terbuka Bogor, bringing together students from various regions to build networks, collaboration, and student-to-student communication.",
       image: "/9.svg",
       imagePosition: "object-[center_42%]",
     },
     {
-      title: "Rapat Organisasi Ormawa",
+      title: "Ormawa Organization Meeting",
       description:
-        "Mengikuti rapat luar biasa perdana sekaligus peresmian SK Himakom (Himpunan Mahasiswa Komunikasi) di bawah naungan Ormawa UT Bogor. Berperan aktif sebagai salah satu pencetus pendirian organisasi mahasiswa komunikasi pertama di UT Bogor yang disahkan secara resmi oleh pihak universitas.",
+        "Attended the inaugural extraordinary meeting and the official endorsement of the Himakom (Communication Student Association) decree under UT Bogor Student Organization. Acted as a co-founder of the first communication student organization at UT Bogor, officially validated by the university.",
       image: "/12.svg",
       imagePosition: "object-[center_42%]",
     },
     {
-      title: "Narasumber Belajar Bersama Mahasiswa Baru UT Bogor",
+      title: "Speaker for UT Bogor New Student Study Sessions",
       description:
-        "Menginisiasi dan menjadi narasumber aktif dalam kegiatan belajar bersama bagi mahasiswa baru Program Studi Ilmu Komunikasi Universitas Terbuka Bogor. Membagikan metode belajar efektif dan kiat adaptasi perkuliahan jarak jauh kepada lebih dari 80 mahasiswa baru yang hadir.",
+        "Initiated and served as a speaker in study group sessions for new Communication Science students at Universitas Terbuka Bogor. Shared effective study methods and tips for adapting to distance learning with more than 80 new students in attendance.",
       image: "/4.svg",
       imagePosition: "object-[center_40%]",
     },
@@ -151,10 +151,10 @@ export default function Organisasi() {
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16">
           <div className="text-center md:text-left">
             <span className="text-xs font-black tracking-widest text-[#5BC0BE] uppercase mb-3 block">
-              Dokumentasi Aktivitas
+              Activity Documentation
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1F2937] dark:text-zinc-50 tracking-tight leading-none">
-              Kegiatan Organisasi
+              Organizational Activities
             </h2>
             <div className="h-1 w-12 bg-gradient-to-r from-[#5BC0BE] to-[#3A506B] rounded-full mt-4 mx-auto md:mx-0" />
           </div>
@@ -169,7 +169,7 @@ export default function Organisasi() {
                   ? "border-[#3A506B]/30 hover:border-[#5BC0BE] text-[#3A506B] hover:text-[#5BC0BE] dark:border-zinc-700 dark:text-zinc-300 dark:hover:text-[#5BC0BE] dark:hover:border-[#5BC0BE] cursor-pointer hover:scale-105 active:scale-95 shadow-sm"
                   : "border-gray-200 text-gray-300 dark:border-zinc-800 dark:text-zinc-700 cursor-not-allowed opacity-50"
               }`}
-              aria-label="Geser Kiri"
+              aria-label="Scroll Left"
             >
               <ChevronLeft className="w-5 h-5" />
             </button>
@@ -181,7 +181,7 @@ export default function Organisasi() {
                   ? "border-[#3A506B]/30 hover:border-[#5BC0BE] text-[#3A506B] hover:text-[#5BC0BE] dark:border-zinc-700 dark:text-zinc-300 dark:hover:text-[#5BC0BE] dark:hover:border-[#5BC0BE] cursor-pointer hover:scale-105 active:scale-95 shadow-sm"
                   : "border-gray-200 text-gray-300 dark:border-zinc-800 dark:text-zinc-700 cursor-not-allowed opacity-50"
               }`}
-              aria-label="Geser Kanan"
+              aria-label="Scroll Right"
             >
               <ChevronRight className="w-5 h-5" />
             </button>
@@ -232,7 +232,7 @@ export default function Organisasi() {
 
         {/* Mobile / Tablet Swipe Hint */}
         <div className="flex justify-center items-center gap-2 mt-4 md:hidden text-xs text-[#9CA3AF] dark:text-zinc-500 font-bold uppercase tracking-wider">
-          <span>Geser kiri untuk melihat lainnya</span>
+          <span>Swipe left to see more</span>
           <span className="animate-bounce-horizontal">→</span>
         </div>
       </div>

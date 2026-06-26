@@ -109,10 +109,10 @@ export default function About() {
         {/* Section Header */}
         <div className="mb-16 text-center lg:text-left">
           <span className="text-xs font-black tracking-widest text-[#5BC0BE] uppercase mb-3 block">
-            Perjalanan Karir
+            Career Journey
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1F2937] dark:text-zinc-50 tracking-tight leading-none">
-            Tentang Saya & Ringkasan Karir
+            About Me & Career Summary
           </h2>
           <div className="h-1 w-12 bg-gradient-to-r from-[#5BC0BE] to-[#3A506B] rounded-full mt-4 mx-auto lg:mx-0" />
         </div>
@@ -154,8 +154,8 @@ export default function About() {
                   <Building className="w-5 h-5" />
                 </div>
                 <div>
-                  <p className="text-[10px] font-bold text-[#6B7280] dark:text-zinc-400 leading-none uppercase tracking-wider">Properti</p>
-                  <p className="text-xs font-black text-[#3A506B] dark:text-white mt-1">5 Aktif Dikelola</p>
+                  <p className="text-[10px] font-bold text-[#6B7280] dark:text-zinc-400 leading-none uppercase tracking-wider">Properties</p>
+                  <p className="text-xs font-black text-[#3A506B] dark:text-white mt-1">5 Actively Assists Managed</p>
                 </div>
               </motion.div>
 
@@ -169,8 +169,8 @@ export default function About() {
                   <Layers className="w-5 h-5" />
                 </div>
                 <div>
-                  <p className="text-[10px] font-bold text-[#6B7280] dark:text-zinc-400 leading-none uppercase tracking-wider">Unit</p>
-                  <p className="text-xs font-black text-[#3A506B] dark:text-white mt-1">110+ Hunian</p>
+                  <p className="text-[10px] font-bold text-[#6B7280] dark:text-zinc-400 leading-none uppercase tracking-wider">Units</p>
+                  <p className="text-xs font-black text-[#3A506B] dark:text-white mt-1">110+ Units</p>
                 </div>
               </motion.div>
             </motion.div>
@@ -188,7 +188,7 @@ export default function About() {
                 variants={itemVariants}
                 className="text-[#6B7280] dark:text-zinc-400 leading-relaxed mb-8 text-base sm:text-lg font-medium"
               >
-                Memiliki latar belakang di bidang Administrasi Perkantoran, Ilmu Komunikasi, dan Manajemen Operasional Properti. Melalui perpaduan keterampilan administratif yang terstruktur, kompetensi komunikasi interpersonal yang kuat, serta pengalaman membantu mengelola operasional harian properti, saya berkomitmen untuk mendukung efisiensi kerja tim dan hospitality yang berorientasi pada kepuasan pelanggan.
+                With a background in Office Administration, Communication Sciences, and Property Operations Management. By combining structured administrative skills, strong interpersonal communication competencies, and experience in assisting with daily property operations, I am committed to supporting team efficiency and client-satisfaction-oriented hospitality.
               </motion.p>
 
               {/* Education and details */}
@@ -206,10 +206,10 @@ export default function About() {
                       Universitas Terbuka
                     </h3>
                     <p className="text-xs text-[#6B7280] dark:text-zinc-400 mt-1 font-semibold">
-                      S1 Ilmu Komunikasi
+                      Bachelor of Communication Science
                     </p>
                     <p className="text-[10px] text-[#9CA3AF] dark:text-zinc-500 mt-1.5 font-bold uppercase tracking-wider">
-                      2024 - Sekarang | IPK 3.44
+                      2024 - Present | GPA 3.44
                     </p>
                   </div>
                 </motion.div>
@@ -227,7 +227,7 @@ export default function About() {
                       SMK Yasidik Parakansalak
                     </h3>
                     <p className="text-xs text-[#6B7280] dark:text-zinc-400 mt-1 font-semibold">
-                      Otomatisasi & Tata Kelola Perkantoran (OTKP)
+                      Office Automation & Governance
                     </p>
                     <p className="text-[10px] text-[#9CA3AF] dark:text-zinc-500 mt-1.5 font-bold uppercase tracking-wider">
                       2020 - 2023
@@ -245,10 +245,10 @@ export default function About() {
                   </div>
                   <div>
                     <h3 className="font-bold text-[#3A506B] dark:text-zinc-100 text-sm leading-snug">
-                      Sertifikasi Staf FO & HK
+                      FO & HK Staff Certification
                     </h3>
                     <p className="text-xs text-[#6B7280] dark:text-zinc-400 mt-1 font-semibold">
-                      PT Behomy Solusi Property • Agustus 2025
+                      PT Behomy Solusi Property • August 2025
                     </p>
                   </div>
                 </motion.div>

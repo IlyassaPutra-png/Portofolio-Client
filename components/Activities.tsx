@@ -10,30 +10,45 @@ export default function Activities() {
   const [canScrollLeft, setCanScrollLeft] = useState(false);
   const [canScrollRight, setCanScrollRight] = useState(true);
 
-  const activities = [
+  interface ActivityItem {
+    title: string;
+    description: string;
+    image: string;
+    imagePosition: string;
+    link?: string;
+  }
+
+  const activities: ActivityItem[] = [
     {
-      title: "Pelatihan Operasional Front Office & Housekeeping",
-      description: "Terlibat aktif dalam program pelatihan operasional Front Office dan Housekeeping yang diselenggarakan oleh PT Behomy Solusi Property. Berhasil meraih penghargaan sebagai 'Karyawan Paling Aktif', membuktikan dedikasi tinggi, kedisiplinan, dan kemampuan adaptasi yang cepat dalam operasional pelayanan pelanggan.",
+      title: "Operational Documentation & Team Service Standards",
+      description: "A video documentation project I designed and produced to provide a comprehensive overview of how our team works daily to maintain quality, comfort, and reliable service that every customer can trust.",
+      image: "/Projek.svg",
+      imagePosition: "object-cover",
+      link: "https://youtu.be/6uAARxknBTM?si=HToSDZo3RhzPGWzw",
+    },
+    {
+      title: "Front Office & Housekeeping Operational Training",
+      description: "Actively involved in the Front Office and Housekeeping operational training program organized by PT Behomy Solusi Property. Awarded 'Most Active Employee', demonstrating high dedication, discipline, and rapid adaptability in customer service operations.",
       image: "/1.svg",
       imagePosition: "object-[center_45%]",
     },
     {
       title: "Master of Ceremonies (MC)",
-      description: "Dalam peran ini, saya bertanggung jawab menjaga alur acara tetap dinamis, menjembatani komunikasi antar pilar bisnis yang berbeda, serta membangun atmosfer yang suportif namun tetap formal sepanjang agenda evaluasi dan perencanaan strategis berlangsung. ",
+      description: "In this role, I was responsible for keeping the event flow dynamic, bridging communication between different business pillars, and building a supportive yet formal atmosphere throughout the evaluation and strategic planning agenda.",
       image: "/6.svg",
       imagePosition: "object-[center_42%]",
     },
     {
-      title: "Take a lead project SOP",
-      description: "Di proyek ini, saya bertindak sebagai Project Lead yang bertanggung jawab penuh dalam merancang end-to-end pembuatan SOP komprehensif, mulai dari tahap inisiasi hingga siap diproduksi. Bekerja sama erat dengan digital agency PT Beyondcy Global, saya mengomandoi setiap fase krusial: memimpin kick-off meeting, merumuskan konsep kreatif.",
+      title: "Lead SOP Project",
+      description: "In this project, I acted as the Project Lead with full responsibility for designing the end-to-end creation of a comprehensive SOP, from initiation to production-ready status. Working closely with digital agency PT Beyondcy Global, I commanded each crucial phase: leading kick-off meetings and formulating creative concepts.",
       image: "/7.svg",
       imagePosition: "object-[center_42%]",
     },
     {
-      title: "Komunikasi Korporasi & Kemitraan",
-      description: "Menjalin kerja sama dengan PR Diamond Land (Dave Apartment) dalam kegiatan pemasaran unit sewa bulanan dan koordinasi operasional. Membangun serta menjaga hubungan baik dengan tenant untuk meningkatkan kepercayaan dan kepuasan pelanggan. Menjadi penghubung antara perusahaan, manajemen apartemen, dan tenant guna mendukung kelancaran operasional dan pencapaian target hunian.",
+      title: "Corporate Communication & Partnerships",
+      description: "Collaborated with PR Diamond Land (Dave Apartment) in monthly rental unit marketing and operational coordination. Established and maintained good relations with tenants to increase trust and customer satisfaction. Served as a liaison between the company, apartment management, and tenants to support smooth operations and meet occupancy targets.",
       image: "/11.svg",
-      imagePosition: "object-[center_42%]",
+      imagePosition: "object-[center_50%]",
     }
   ];
 
@@ -118,10 +133,10 @@ export default function Activities() {
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16">
           <div className="text-center md:text-left">
             <span className="text-xs font-black tracking-widest text-[#5BC0BE] uppercase mb-3 block">
-              Dokumentasi Aktivitas
+              Activity Documentation
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1F2937] dark:text-zinc-50 tracking-tight leading-none">
-              Kegiatan Kerja
+              Work Activities
             </h2>
             <div className="h-1 w-12 bg-gradient-to-r from-[#5BC0BE] to-[#3A506B] rounded-full mt-4 mx-auto md:mx-0" />
           </div>
@@ -136,7 +151,7 @@ export default function Activities() {
                   ? "border-[#3A506B]/30 hover:border-[#5BC0BE] text-[#3A506B] hover:text-[#5BC0BE] dark:border-zinc-700 dark:text-zinc-300 dark:hover:text-[#5BC0BE] dark:hover:border-[#5BC0BE] cursor-pointer hover:scale-105 active:scale-95 shadow-sm"
                   : "border-gray-200 text-gray-300 dark:border-zinc-800 dark:text-zinc-700 cursor-not-allowed opacity-50"
               }`}
-              aria-label="Geser Kiri"
+              aria-label="Scroll Left"
             >
               <ChevronLeft className="w-5 h-5" />
             </button>
@@ -148,7 +163,7 @@ export default function Activities() {
                   ? "border-[#3A506B]/30 hover:border-[#5BC0BE] text-[#3A506B] hover:text-[#5BC0BE] dark:border-zinc-700 dark:text-zinc-300 dark:hover:text-[#5BC0BE] dark:hover:border-[#5BC0BE] cursor-pointer hover:scale-105 active:scale-95 shadow-sm"
                   : "border-gray-200 text-gray-300 dark:border-zinc-800 dark:text-zinc-700 cursor-not-allowed opacity-50"
               }`}
-              aria-label="Geser Kanan"
+              aria-label="Scroll Right"
             >
               <ChevronRight className="w-5 h-5" />
             </button>
@@ -173,24 +188,48 @@ export default function Activities() {
                 className="shrink-0 w-[85vw] sm:w-[500px] md:w-[calc(50%-16px)] lg:w-[calc(33.333%-22px)] snap-start flex flex-col bg-white dark:bg-zinc-900/80 backdrop-blur-sm rounded-3xl overflow-hidden border border-gray-150 dark:border-zinc-800 shadow-sm hover:shadow-xl hover:border-[#5BC0BE]/30 dark:hover:border-[#5BC0BE]/20 hover:-translate-y-1.5 transition-all duration-300 group"
               >
                 {/* Image Container */}
-                <div className="relative w-full aspect-[16/9] overflow-hidden bg-gray-50 dark:bg-zinc-950 border-b border-gray-100 dark:border-zinc-850">
-                  <Image
-                    src={act.image}
-                    alt={act.title}
-                    fill
-                    className={`object-cover ${act.imagePosition} transition-transform duration-700 ease-out group-hover:scale-105`}
-                        sizes="(max-w-[768px]) 100vw, 450px"
-                      />
-                                      
-                  {/* Dynamic Category Overlay */}
-                  <div className="absolute top-4 left-4 z-20">
+                {act.link ? (
+                  <a
+                    href={act.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="relative w-full aspect-[16/9] overflow-hidden bg-gray-50 dark:bg-zinc-950 border-b border-gray-100 dark:border-zinc-850 block cursor-pointer"
+                  >
+                    <Image
+                      src={act.image}
+                      alt={act.title}
+                      fill
+                      className={`object-cover ${act.imagePosition} transition-transform duration-700 ease-out group-hover:scale-105`}
+                      sizes="(max-w-[768px]) 100vw, 450px"
+                    />
+                  </a>
+                ) : (
+                  <div className="relative w-full aspect-[16/9] overflow-hidden bg-gray-50 dark:bg-zinc-950 border-b border-gray-100 dark:border-zinc-850">
+                    <Image
+                      src={act.image}
+                      alt={act.title}
+                      fill
+                      className={`object-cover ${act.imagePosition} transition-transform duration-700 ease-out group-hover:scale-105`}
+                      sizes="(max-w-[768px]) 100vw, 450px"
+                    />
                   </div>
-                </div>
+                )}
 
                 {/* Text Content */}
                 <div className="p-6 sm:p-8 flex flex-col flex-1">
                   <h3 className="text-lg sm:text-xl font-extrabold text-[#3A506B] dark:text-zinc-100 leading-snug group-hover:text-[#5BC0BE] transition-colors duration-300 mb-4">
-                    {act.title}
+                    {act.link ? (
+                      <a
+                        href={act.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hover:underline hover:text-[#5BC0BE] transition-colors duration-300"
+                      >
+                        {act.title}
+                      </a>
+                    ) : (
+                      act.title
+                    )}
                   </h3>
                   <p className="text-xs sm:text-sm text-[#6B7280] dark:text-zinc-400 leading-relaxed font-medium mb-6 flex-1">
                     {act.description}
@@ -198,8 +237,22 @@ export default function Activities() {
                   
                   {/* Bottom indicator */}
                   <div className="flex items-center gap-2 text-xs font-extrabold text-[#3A506B] dark:text-[#5BC0BE] uppercase tracking-wider group-hover:gap-3 transition-all duration-300 mt-auto">
-                    {/* <span>Kontribusi & Keterlibatan</span> */}
-                    {/* <ArrowRight className="w-4 h-4" /> */}
+                    {act.link ? (
+                      <a
+                        href={act.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 text-[#5BC0BE] hover:text-[#3A506B] dark:text-[#5BC0BE] dark:hover:text-zinc-100 hover:underline transition-colors duration-300 cursor-pointer"
+                      >
+                        <span>Click here to watch the video</span>
+                        <ArrowRight className="w-3.5 h-3.5" />
+                      </a>
+                    ) : (
+                      <>
+                        {/* <span>Kontribusi & Keterlibatan</span> */}
+                        {/* <ArrowRight className="w-4 h-4" /> */}
+                      </>
+                    )}
                   </div>
                 </div>
               </motion.div>
@@ -209,7 +262,7 @@ export default function Activities() {
 
         {/* Mobile / Tablet Swipe Hint */}
         <div className="flex justify-center items-center gap-2 mt-4 md:hidden text-xs text-[#9CA3AF] dark:text-zinc-500 font-bold uppercase tracking-wider">
-          <span>Geser kiri untuk melihat lainnya</span>
+          <span>Swipe left to see more</span>
           <span className="animate-bounce-horizontal">→</span>
         </div>
       </div>

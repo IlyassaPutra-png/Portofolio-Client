@@ -2,24 +2,11 @@
 
 import React from "react";
 import { Mail } from "lucide-react";
+import { FaTiktok } from "react-icons/fa6";
 import { motion } from "framer-motion";
 
 // Custom SVG components for brand icons
-const LinkedinIcon = (props: React.SVGProps<SVGSVGElement>) => (
-  <svg
-    viewBox="0 0 24 24"
-    fill="none"
-    stroke="currentColor"
-    strokeWidth="2"
-    strokeLinecap="round"
-    strokeLinejoin="round"
-    {...props}
-  >
-    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
-    <rect x="2" y="9" width="4" height="12" />
-    <circle cx="4" cy="4" r="2" />
-  </svg>
-);
+
 
 const InstagramIcon = (props: React.SVGProps<SVGSVGElement>) => (
   <svg
@@ -41,12 +28,12 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   const navLinks = [
-    { name: "Beranda", href: "#" },
-    { name: "Tentang", href: "#about" },
-    { name: "Pengalaman", href: "#experience" },
-    { name: "Keahlian", href: "#skills" },
-    { name: "Kegiatan", href: "#activities" },
-    { name: "Kontak", href: "#contact" },
+    { name: "Home", href: "#" },
+    { name: "About", href: "#about" },
+    { name: "Experience", href: "#experience" },
+    { name: "Skills", href: "#skills" },
+    { name: "Activities", href: "#activities" },
+    { name: "Contact", href: "#contact" },
   ];
 
   const socialLinks = [
@@ -56,9 +43,9 @@ export default function Footer() {
       href: "mailto:hendrikptrstya@gmail.com",
     },
     {
-      name: "LinkedIn",
-      icon: LinkedinIcon,
-      href: "https://www.linkedin.com/in/hendrikptrstya",
+      name: "TikTok",
+      icon: FaTiktok,
+      href: "https://www.tiktok.com/@hendruckk?_r=1&_t=ZS-97RfS7lRS7k",
     },
     {
       name: "Instagram",
@@ -129,7 +116,7 @@ export default function Footer() {
               transition={{ duration: 0.5, delay: 0.1 }}
               className="text-sm text-white/60 dark:text-zinc-400 font-medium tracking-wide max-w-md leading-relaxed"
             >
-              Profesional Administrasi, Komunikasi & Operasional
+              Administration, Communication & Operations Professional
             </motion.p>
           </div>
 

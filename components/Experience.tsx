@@ -13,13 +13,13 @@ export default function Experience() {
       color: "border-l-4 border-l-[#5BC0BE]",
       hoverClass: "hover:shadow-[#5BC0BE]/15 hover:border-[#5BC0BE]/40 dark:hover:border-[#5BC0BE]/30",
       points: [
-        "Membantu mendukung manajemen operasional harian di 5 properti hospitality.",
-        "Mengawasi operasional untuk 94 kamar sewa harian dan 18 kamar sewa bulanan.",
-        "Mengoordinasikan dan mengawasi 17 staf operasional di divisi Front Office, Housekeeping, dan operasional properti.",
-        "Membantu menjaga performa tingkat hunian (occupancy rate) mingguan di atas 85% untuk unit hybrid.",
-        "Mengelola kegiatan pengadaan barang (procurement), kontrol inventaris, dan administrasi aset properti.",
-        "Mengoperasikan aktivitas pemasaran dan penyewaan untuk 18 unit apartemen.",
-        "Mengoordinasikan kegiatan pemeliharaan (maintenance) untuk memastikan kesiapan operasional properti harian dan bulanan."
+        "Assisting in daily operational management support across 5 hospitality properties.",
+        "Supervising operations for 94 daily rental rooms and 18 monthly rental rooms.",
+        "Coordinating and supervising 17 operational staff in Front Office, Housekeeping, and property operations divisions.",
+        "Assisting in maintaining a weekly occupancy rate above 85% for hybrid units.",
+        "Managing procurement activities, inventory control, and property asset administration.",
+        "Managing marketing and leasing activities for 18 apartment units.",
+        "Coordinating maintenance activities to ensure daily and monthly property operational readiness."
       ]
     },
     {
@@ -29,24 +29,24 @@ export default function Experience() {
       color: "border-l-4 border-l-[#3A506B]",
       hoverClass: "hover:shadow-[#3A506B]/15 hover:border-[#3A506B]/40 dark:hover:border-[#3A506B]/30",
       points: [
-        "Melayani lebih dari 30 tamu setiap hari terkait reservasi, check-in, check-out, dan menjawab pertanyaan tamu.",
-        "Mengelola transaksi reservasi dan check-in harian dengan akurasi operasional tinggi.",
-        "Berkontribusi menjaga rating kepuasan di google maps dan OTA",
-        "Mengelola data tamu, dokumentasi reservasi, dan laporan administratif menggunakan Property Management System (PMS).",
-        "Mengoordinasikan permintaan tamu dengan tim housekeeping dan operasional untuk pelayanan maksimal."
+        "Serving over 30 guests daily regarding reservations, check-ins, check-outs, and answering inquiries.",
+        "Managing daily reservation transactions and check-ins with high operational accuracy.",
+        "Contributing to maintaining guest satisfaction ratings on Google Maps and OTAs.",
+        "Managing guest data, reservation documentation, and administrative reports using the Property Management System (PMS).",
+        "Coordinating guest requests with the housekeeping and operations teams for maximum service delivery."
       ]
     },
     {
-      role: "Staf Housekeeping",
+      role: "Housekeeping Staff",
       company: "Behomy Cibinong Suite",
       period: "Jan 2024 – Dec 2024",
       color: "border-l-4 border-l-gray-400",
       hoverClass: "hover:shadow-gray-400/15 hover:border-gray-400/40 dark:hover:border-zinc-700/50",
       points: [
-        "Menjaga kebersihan kamar tamu dan area publik sesuai standar pelayanan hospitality.",
-        "Mempersiapkan kamar, amenities, dan fasilitas untuk memastikan kesiapan hunian bagi tamu.",
-        "Melakukan inspeksi kamar secara berkala dan melaporkan kendala pemeliharaan jika diperlukan.",
-        "Mendukung kenyamanan tamu secara keseluruhan melalui pemeliharaan kebersihan yang konsisten."
+        "Maintaining cleanliness of guest rooms and public areas according to hospitality service standards.",
+        "Preparing rooms, amenities, and facilities to ensure occupancy readiness for guests.",
+        "Conducting periodic room inspections and reporting maintenance issues when necessary.",
+        "Supporting overall guest comfort through consistent cleanliness maintenance."
       ]
     },
     {
@@ -56,10 +56,10 @@ export default function Experience() {
       color: "border-l-4 border-l-[#F4A261]",
       hoverClass: "hover:shadow-[#F4A261]/15 hover:border-[#F4A261]/40 dark:hover:border-[#F4A261]/30",
       points: [
-        "Mengelola operasional harian properti rumah kos dengan kapasitas 7 kamar.",
-        "Menjaga tingkat hunian sekitar 60% melalui layanan bantuan penghuni dan pengawasan operasional.",
-        "Menangani proses onboarding penghuni kos, mulai dari check-in hingga check-out.",
-        "Mengoordinasikan permintaan pemeliharaan kamar dan memastikan kenyamanan para penghuni kos."
+        "Managing daily operations of a boarding house property with a capacity of 7 rooms.",
+        "Maintaining an occupancy rate around 60% through resident assistance services and operational supervision.",
+        "Handling the onboarding process for boarding house residents, from check-in to check-out.",
+        "Coordinating room maintenance requests and ensuring the comfort of boarding house residents."
       ]
     }
   ];
@@ -150,14 +150,14 @@ export default function Experience() {
         {/* Header */}
         <div className="text-center md:text-left mb-16">
           <span className="text-xs font-black tracking-widest text-[#5BC0BE] uppercase mb-3 block">
-            Riwayat Pekerjaan
+            Work History
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1F2937] dark:text-zinc-50 tracking-tight leading-none">
-            Pengalaman Kerja
+            Work Experience
           </h2>
           <div className="h-1 w-12 bg-gradient-to-r from-[#5BC0BE] to-[#3A506B] rounded-full mt-4 mx-auto md:mx-0" />
           <p className="text-sm text-[#6B7280] dark:text-zinc-400 mt-5 max-w-xl font-medium leading-relaxed">
-            Catatan komprehensif mengenai kontribusi profesional saya di bidang pelayanan, administrasi, dan manajemen operasional.
+            A comprehensive record of my professional contributions in service, administration, and operational management.
           </p>
         </div>
 
@@ -208,7 +208,7 @@ export default function Experience() {
 
         {/* Mobile Swipe Hint */}
         <div className="flex justify-center items-center gap-2 mt-4 md:hidden text-xs text-[#9CA3AF] dark:text-zinc-500 font-bold uppercase tracking-wider">
-          <span>Geser kiri untuk melihat lainnya</span>
+          <span>Swipe left to see more</span>
           <span className="animate-bounce-horizontal">→</span>
         </div>
       </div>

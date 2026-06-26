@@ -19,58 +19,58 @@ export default function PropertArea() {
 
   const properties = [
     {
-      title: "Behomy Suite Cibinong (52 Kamar)",
+      title: "Behomy Cibinong Suite (52 Rooms)",
       description:
-        "Portofolio hospitality terbesar dengan total 52 unit kamar tidur tipe Standard dan Superior. Mengelola kelancaran operasional harian, standarisasi fasilitas housekeeping, serta menjaga konsistensi tingkat hunian harian.",
-      image: "/21.svg",
+        "The largest hospitality portfolio with a total of 52 Standard and Superior guest rooms. Managing smooth daily operations, standardizing housekeeping facilities, and maintaining consistent daily occupancy rates.",
+      image: "/Pusat.svg",
       rooms: 52,
       roomTypes: "Standard & Superior Room",
-      mapsUrl: "https://maps.google.com",
+      mapsUrl: "https://maps.app.goo.gl/wA9jJCAzud1MR9Fd7?g_st=ic",
     },
     {
-      title: "Behomy Residence Suite (23 Kamar)",
+      title: "Behomy Veteran Raya (23 Rooms)",
       description:
-        "Unit hunian harian berkapasitas 23 kamar dengan konfigurasi Superior dan Standard Room. Bertanggung jawab atas pengelolaan tamu, koordinasi check-in/out cepat, dan pengawasan kualitas kenyamanan kamar secara berkala.",
-      image: "/22.svg",
+        "Daily rental units featuring 23 rooms configured as Superior and Standard Rooms. Responsible for guest management, coordinating fast check-ins/outs, and conducting periodic quality inspections of guest comfort.",
+      image: "/Veteran.svg",
       rooms: 23,
       roomTypes: "Superior & Standard Room",
-      mapsUrl: "https://maps.google.com",
+      mapsUrl: "https://maps.app.goo.gl/3vE6tCzEzT3DBZJVA?g_st=ic",
     },
     {
-      title: "Behomy Classic Unit (9 Kamar)",
+      title: "Behomy Urban Suite Bekasi (9 Rooms)",
       description:
-        "Properti butik sewa harian yang terdiri dari 9 kamar Standard Room. Memfokuskan manajemen pada pemeliharaan preventif fasilitas kamar dan pelayanan tamu secara privat untuk memastikan tingkat kepuasan tinggi.",
-      image: "/23.svg",
+        "A boutique daily rental property consisting of 9 Standard Rooms. Focusing management on preventive maintenance of room facilities and personalized guest services to ensure high satisfaction levels.",
+      image: "/Urban.svg",
       rooms: 9,
       roomTypes: "Standard Room Only",
-      mapsUrl: "https://maps.google.com",
+      mapsUrl: "https://maps.app.goo.gl/3tq7RiTXu3vJUcxC7?g_st=ic",
     },
     {
-      title: "Behomy Premium Suite (10 Kamar)",
+      title: "Behomy Urban Connect Bekasi (10 Rooms)",
       description:
-        "Pengelolaan 10 unit kamar tipe Superior Room kelas premium. Berfokus pada pelayanan tamu bernilai tinggi, kesiapan amenities kelas satu, serta optimalisasi review positif pada platform pemesanan online.",
-      image: "/24.svg",
+        "Management of 10 premium Superior Rooms. Focusing on high-value guest service, first-class amenities readiness, and optimizing positive reviews on online booking platforms.",
+      image: "/Connect.svg",
       rooms: 10,
       roomTypes: "Superior Room Only",
-      mapsUrl: "https://maps.google.com",
+      mapsUrl: "https://maps.app.goo.gl/kU839YdEyKU51uH48?g_st=ic",
     },
     {
-      title: "Dave Apartment Portfolio (20 Unit)",
+      title: "Dave Apartment (20 Units)",
       description:
-        "Dipercaya sebagai agen pemasaran dan penyewaan resmi untuk 20 unit apartemen ( Dave Apartment - Diamond Land ). Mengelola promosi unit, negosiasi dengan calon tenant bulanan, dan proses serah terima unit.",
-      image: "/26.svg",
+        "Trusted as the official marketing and leasing agent for 20 apartment units (Dave Apartment - Diamond Land). Managing unit promotions, negotiating with potential monthly tenants, and handling unit handovers.",
+      image: "/Dave.svg",
       rooms: 20,
-      roomTypes: "Apartemen (Sewa Bulanan)",
-      mapsUrl: "https://maps.google.com",
+      roomTypes: "Apartment (Monthly Rental)",
+      mapsUrl: "https://maps.app.goo.gl/apZNLzdtmR4mSFva9",
     },
     {
-      title: "Kost Behomy Teduh (18 Kamar)",
+      title: "Kost Behomy Teduh (18 Rooms)",
       description:
-        "Properti rumah kos eksklusif dengan kapasitas 18 kamar sewa bulanan. Mengatur penagihan bulanan, onboarding penghuni kost baru, penyelesaian keluhan tenant, serta pemeliharaan fasilitas bersama.",
-      image: "/25.svg",
+        "An exclusive boarding house property with a capacity of 18 monthly rental rooms. Managing monthly billing, onboarding new residents, resolving tenant complaints, and maintaining shared facilities.",
+      image: "/Teduh.svg",
       rooms: 18,
-      roomTypes: "Kost Eksklusif Bulanan",
-      mapsUrl: "https://maps.google.com",
+      roomTypes: "Exclusive Monthly Boarding House",
+      mapsUrl: "https://maps.app.goo.gl/8t5cyVw98nSZAKbR7",
     },
   ];
 
@@ -167,14 +167,14 @@ export default function PropertArea() {
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16">
           <div className="text-center md:text-left">
             <span className="text-xs font-black tracking-widest text-[#5BC0BE] uppercase mb-3 block">
-              Portofolio Kelolaan
+              Managed Portfolio
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1F2937] dark:text-zinc-50 tracking-tight leading-none">
               Property Area
             </h2>
             <div className="h-1 w-12 bg-gradient-to-r from-[#5BC0BE] to-[#3A506B] rounded-full mt-4 mx-auto md:mx-0" />
             <p className="text-sm text-[#6B7280] dark:text-zinc-400 mt-5 max-w-xl font-medium leading-relaxed">
-              Daftar aset properti hospitality, kos eksklusif, dan unit apartemen yang aktif dikelola dengan manajemen operasional berstandar tinggi.
+              A portfolio of properties and apartment units. I assists property manager, driving success across operations, marketing, and staff development.
             </p>
           </div>
 
@@ -188,7 +188,7 @@ export default function PropertArea() {
                   ? "border-[#3A506B]/30 hover:border-[#5BC0BE] text-[#3A506B] hover:text-[#5BC0BE] dark:border-zinc-700 dark:text-zinc-300 dark:hover:text-[#5BC0BE] dark:hover:border-[#5BC0BE] cursor-pointer shadow-sm"
                   : "border-gray-200 text-gray-300 dark:border-zinc-800 dark:text-zinc-700 cursor-not-allowed opacity-50"
               }`}
-              aria-label="Geser Kiri"
+              aria-label="Scroll Left"
             >
               <ChevronLeft className="w-4 h-4" />
             </button>
@@ -200,7 +200,7 @@ export default function PropertArea() {
                   ? "border-[#3A506B]/30 hover:border-[#5BC0BE] text-[#3A506B] hover:text-[#5BC0BE] dark:border-zinc-700 dark:text-zinc-300 dark:hover:text-[#5BC0BE] dark:hover:border-[#5BC0BE] cursor-pointer shadow-sm"
                   : "border-gray-200 text-gray-300 dark:border-zinc-800 dark:text-zinc-700 cursor-not-allowed opacity-50"
               }`}
-              aria-label="Geser Kanan"
+              aria-label="Scroll Right"
             >
               <ChevronRight className="w-4 h-4" />
             </button>
@@ -241,7 +241,7 @@ export default function PropertArea() {
                   <div className="flex items-center gap-3 mb-3 text-[#6B7280] dark:text-zinc-400">
                     <div className="flex items-center gap-1.5">
                       <Building className="w-4 h-4 text-[#5BC0BE] shrink-0" />
-                      <span className="text-xs font-bold whitespace-nowrap">{prop.rooms} Unit / Kamar</span>
+                      <span className="text-xs font-bold whitespace-nowrap">{prop.rooms} Units / Rooms</span>
                     </div>
                     <div className="w-1 h-1 rounded-full bg-gray-300 dark:bg-zinc-700" />
                     <div className="flex items-center gap-1.5 min-w-0">
@@ -267,7 +267,7 @@ export default function PropertArea() {
                       className="inline-flex items-center gap-2 text-xs font-extrabold text-[#3A506B] hover:text-[#5BC0BE] dark:text-[#5BC0BE] dark:hover:text-white transition-all duration-300 group/btn"
                     >
                       <MapPin className="w-4 h-4 text-[#5BC0BE] animate-pulse" />
-                      <span className="uppercase tracking-wider font-extrabold">Lihat Lokasi Maps</span>
+                      <span className="uppercase tracking-wider font-extrabold">View Location on Maps</span>
                       <ExternalLink className="w-3.5 h-3.5 opacity-0 -translate-y-0.5 group-hover/btn:opacity-100 group-hover/btn:translate-x-0.5 group-hover/btn:translate-y-0 transition-all duration-300" />
                     </a>
                   </div>
@@ -279,7 +279,7 @@ export default function PropertArea() {
 
         {/* Mobile / Tablet Swipe Hint */}
         <div className="flex justify-center items-center gap-2 mt-4 md:hidden text-xs text-[#9CA3AF] dark:text-zinc-500 font-bold uppercase tracking-wider">
-          <span>Geser kiri untuk melihat lainnya</span>
+          <span>Swipe left to see more</span>
           <span className="animate-bounce-horizontal">→</span>
         </div>
       </div>

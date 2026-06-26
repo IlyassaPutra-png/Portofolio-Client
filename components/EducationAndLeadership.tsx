@@ -8,30 +8,30 @@ export default function EducationAndLeadership() {
   const education = [
     {
       institution: "Universitas Terbuka",
-      degree: "S1 Ilmu Komunikasi",
-      period: "2024 - Sekarang",
-      gpa: "IPK: 3.44/4.00",
-      details: "Fokus pada komunikasi korporat, hubungan masyarakat, hubungan media, dan public speaking. Menerapkan teori komunikasi dalam alur kerja manajemen pelayanan dan pengelolaan hubungan dengan pelanggan."
+      degree: "Bachelor of Communication Science",
+      period: "2024 - Present",
+      gpa: "GPA: 3.44/4.00",
+      details: "Focuses on corporate communication, public relations, media relations, and public speaking. Applying communication theories to service management workflows and guest relationship management."
     },
     {
       institution: "SMK Yasidik Parakansalak",
-      degree: "Otomatisasi & Tata Kelola Perkantoran (OTKP)",
+      degree: "Office Automation & Governance",
       period: "2020 – 2023",
       gpa: null,
-      details: "Mempelajari tata kelola administrasi perkantoran, manajemen arsip, pengelolaan basis data dokumen, korespondensi bisnis, dan manajemen operasional kantor."
+      details: "Studied office administration governance, records management, document database management, business correspondence, and office operational management."
     }
   ];
 
   const leadership = [
     {
-      role: "Wakil Ketua Himpunan",
-      org: "Himpunan Mahasiswa Ilmu Komunikasi (HIMA ILKOM) – Universitas Terbuka",
-      period: "Maret 2025 – Januari 2026",
+      role: "Vice President of Student Association",
+      org: "Communication Science Student Association (HIMA ILKOM) – Universitas Terbuka",
+      period: "March 2025 – January 2026",
       points: [
-        "Mendukung perencanaan dan pelaksanaan program pengembangan mahasiswa serta berbagai inisiatif organisasi.",
-        "Mengoordinasikan komunikasi internal antara anggota badan pengurus harian dengan panitia pelaksana acara.",
-        "Membentuk badan pengurus harian Organisasi dan sekaligus ikut serta membuat Organisasi Kemahasiswaan di UT Bogor.",
-        "Membantu menyelenggarakan kegiatan akademik dan kemahasiswaan guna mendorong keterlibatan serta kolaborasi aktif."
+        "Supporting the planning and execution of student development programs and various organizational initiatives.",
+        "Coordinating internal communication between the daily executive board members and event committees.",
+        "Establishing the daily executive board of the organization and actively participating in creating student organizations at UT Bogor.",
+        "Assisting in organizing academic and student events to foster active engagement and collaboration."
       ]
     }
   ];
@@ -124,7 +124,7 @@ export default function EducationAndLeadership() {
                 <GraduationCap className="w-5.5 h-5.5" />
               </div>
               <h2 className="text-2xl font-extrabold text-[#1F2937] dark:text-zinc-50 tracking-tight">
-                Pendidikan & Pelatihan
+                Education & Training
               </h2>
             </div>
 
@@ -175,7 +175,7 @@ export default function EducationAndLeadership() {
                   <Users className="w-5.5 h-5.5" />
                 </div>
                 <h2 className="text-2xl font-extrabold text-[#1F2937] dark:text-zinc-50 tracking-tight">
-                  Kepemimpinan & Organisasi
+                  Leadership & Organization
                 </h2>
               </motion.div>
 
@@ -214,7 +214,7 @@ export default function EducationAndLeadership() {
                   <Award className="w-5.5 h-5.5" />
                 </div>
                 <h2 className="text-xl font-bold text-[#1F2937] dark:text-zinc-100 tracking-tight">
-                  Sertifikasi
+                  Certifications
                 </h2>
               </div>
 
@@ -224,10 +224,10 @@ export default function EducationAndLeadership() {
                 </div>
                 <div>
                   <h4 className="font-extrabold text-[#3A506B] dark:text-zinc-200 text-sm">
-                    Pelatihan Staf FO & HK
+                    FO & HK Staff Training
                   </h4>
                   <p className="text-xs text-[#6B7280] dark:text-zinc-400 mt-1 font-semibold">
-                    PT Behomy Solusi Property • Agustus 2025
+                    PT Behomy Solusi Property • August 2025
                   </p>
                 </div>
               </div>

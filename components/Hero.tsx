@@ -3,7 +3,7 @@
 import React from "react";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
-import { Download, Mail, Sparkles, Star, TrendingUp, Home } from "lucide-react";
+import { Download, Mail, Star, Home, Languages } from "lucide-react";
 import { motion } from "framer-motion";
 
 export default function Hero() {
@@ -160,7 +160,7 @@ export default function Hero() {
           <motion.div variants={itemVariants}>
             <span className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-bold bg-[#5BC0BE]/15 dark:bg-[#5BC0BE]/20 text-[#5BC0BE] border border-[#5BC0BE]/30 mb-8 shadow-sm backdrop-blur-md">
               <span className="w-2 h-2 rounded-full bg-[#5BC0BE] animate-pulse" />
-              Terbuka untuk Kesempatan Baru
+              Open to New Opportunities
             </span>
           </motion.div>
 
@@ -168,21 +168,21 @@ export default function Hero() {
             variants={itemVariants}
             className="text-4xl sm:text-5xl lg:text-6.5xl font-black tracking-tight text-[#1F2937] dark:text-zinc-50 leading-[1.05] mb-6"
           >
-            Hi, Saya <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#3A506B] via-[#4a6382] to-[#5BC0BE] dark:from-[#5BC0BE] dark:via-[#83DFDD] dark:to-[#3A506B] font-extrabold select-none">Hendrik</span>
+            Hi, I&apos;m <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#3A506B] via-[#4a6382] to-[#5BC0BE] dark:from-[#5BC0BE] dark:via-[#83DFDD] dark:to-[#3A506B] font-extrabold select-none">Hendrik</span>
           </motion.h1>
 
           <motion.h2
             variants={itemVariants}
             className="text-2xl sm:text-3xl font-extrabold text-[#3A506B] dark:text-zinc-300 mb-6 tracking-wide"
           >
-            Administrasi, Komunikasi & Operasional
+            Administration, Communication & Asisten Property Manager
           </motion.h2>
 
           <motion.p
             variants={itemVariants}
             className="max-w-xl text-base sm:text-lg text-[#6B7280] dark:text-zinc-400 leading-relaxed mb-10 mx-auto lg:mx-0 font-medium"
           >
-            Seorang profesional yang terampil di bidang administrasi perkantoran, hubungan komunikasi, serta operasional properti. Memiliki pengalaman dalam mengelola layanan operasional, koordinasi tim harian, manajemen administrasi, dan kepemimpinan organisasi.
+            A skilled professional in office administration, communication relations, and property operations. Experienced assists managing operational services, daily team coordination, administrative management, and organizational leadership.
           </motion.p>
 
           <motion.div
@@ -195,7 +195,7 @@ export default function Hero() {
             >
               <a href="/Hendrik_Resume.pdf" download="Hendrik_Resume.pdf">
                 <Download className="w-5 h-5" />
-                Unduh CV
+                Download CV
               </a>
             </Button>
 
@@ -206,7 +206,7 @@ export default function Hero() {
             >
               <a href="#contact">
                 <Mail className="w-5 h-5 text-[#5BC0BE]" />
-                Hubungi Saya
+                Contact Me
               </a>
             </Button>
           </motion.div>
@@ -218,15 +218,34 @@ export default function Hero() {
           >
             <div className="group cursor-default">
               <p className="text-3xl sm:text-4xl font-black text-[#3A506B] dark:text-[#5BC0BE] transition-transform group-hover:scale-105 inline-block origin-left duration-300">5+</p>
-              <p className="text-xs text-[#6B7280] dark:text-zinc-500 font-semibold mt-1.5">Properti Dikelola</p>
+              <p className="text-xs text-[#6B7280] dark:text-zinc-500 font-semibold mt-1.5">Assists Managed Properties</p>
             </div>
             <div className="group cursor-default">
               <p className="text-3xl sm:text-4xl font-black text-[#3A506B] dark:text-[#5BC0BE] transition-transform group-hover:scale-105 inline-block origin-left duration-300">85%+</p>
-              <p className="text-xs text-[#6B7280] dark:text-zinc-500 font-semibold mt-1.5">Tingkat Hunian (Okupansi)</p>
+              <p className="text-xs text-[#6B7280] dark:text-zinc-500 font-semibold mt-1.5">Occupancy Rate</p>
             </div>
             <div className="group cursor-default">
               <p className="text-3xl sm:text-4xl font-black text-[#3A506B] dark:text-[#5BC0BE] transition-transform group-hover:scale-105 inline-block origin-left duration-300">17+</p>
-              <p className="text-xs text-[#6B7280] dark:text-zinc-500 font-semibold mt-1.5">Staf Operasional</p>
+              <p className="text-xs text-[#6B7280] dark:text-zinc-500 font-semibold mt-1.5">Operational Staff</p>
+            </div>
+          </motion.div>
+
+          {/* Languages Section */}
+          <motion.div
+            variants={itemVariants}
+            className="flex flex-wrap items-center gap-3 mt-6 pt-6 border-t border-gray-200/60 dark:border-zinc-800/80 max-w-lg mx-auto lg:mx-0"
+          >
+            <div className="flex items-center gap-2 text-xs font-bold text-[#6B7280] dark:text-zinc-500 uppercase tracking-wider mr-1">
+              <Languages className="w-4 h-4 text-[#5BC0BE]" />
+              <span>language:</span>
+            </div>
+            <div className="inline-flex items-center text-xs font-bold px-3 py-1.5 rounded-lg bg-gray-50 text-[#3A506B] border border-gray-100 dark:bg-zinc-900/60 dark:text-zinc-300 dark:border-zinc-800 hover:border-[#5BC0BE] hover:text-[#5BC0BE] dark:hover:text-[#5BC0BE] hover:scale-105 transition-all duration-200 cursor-default shadow-sm gap-1.5">
+              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+              <span>Indonesia (Active)</span>
+            </div>
+            <div className="inline-flex items-center text-xs font-bold px-3 py-1.5 rounded-lg bg-gray-50 text-[#3A506B] border border-gray-100 dark:bg-zinc-900/60 dark:text-zinc-300 dark:border-zinc-800 hover:border-[#5BC0BE] hover:text-[#5BC0BE] dark:hover:text-[#5BC0BE] hover:scale-105 transition-all duration-200 cursor-default shadow-sm gap-1.5">
+              <span className="w-2 h-2 rounded-full bg-amber-500" />
+              <span>English (Passive)</span>
             </div>
           </motion.div>
         </motion.div>
@@ -267,8 +286,8 @@ export default function Hero() {
                 <Star className="w-5 h-5 fill-[#F4A261]" />
               </div>
               <div>
-                <p className="text-[10px] font-bold text-[#6B7280] dark:text-zinc-400 leading-none uppercase tracking-wider">Pendidikan</p>
-                <p className="text-xs font-black text-[#3A506B] dark:text-white mt-1">Universitas Terbuka</p>
+                <p className="text-[10px] font-bold text-[#6B7280] dark:text-zinc-400 leading-none uppercase tracking-wider">Education</p>
+                <p className="text-xs font-black text-[#3A506B] dark:text-white mt-1">Communication Studies</p>
               </div>
             </motion.div>
 
@@ -293,8 +312,8 @@ export default function Hero() {
                 <Home className="w-5 h-5" />
               </div>
               <div>
-                <p className="text-[11px] font-bold text-[#6B7280] dark:text-zinc-400 leading-none">Domisili</p>
-                <p className="text-xs font-black text-[#3A506B] dark:text-white mt-1">Parakansalak, Sukabumi</p>
+                <p className="text-[11px] font-bold text-[#6B7280] dark:text-zinc-400 leading-none">Location</p>
+                <p className="text-xs font-black text-[#3A506B] dark:text-white mt-1">Bogor, Indonesia</p>
               </div>
             </div>
           </motion.div>
