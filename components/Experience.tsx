@@ -177,7 +177,7 @@ export default function Experience() {
               className={`shrink-0 w-[85vw] sm:w-[500px] md:w-auto snap-center flex flex-col bg-white dark:bg-zinc-900/80 backdrop-blur-sm rounded-2xl shadow-sm border border-gray-150 dark:border-zinc-800 ${exp.color} ${exp.hoverClass} p-6 md:p-8 hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300`}
             >
               {/* Header */}
-              <div className="flex justify-between items-start gap-4 mb-4">
+              <div className="flex flex-col sm:flex-row justify-between items-start gap-3 sm:gap-4 mb-4">
                 <div>
                   <h3 className="font-extrabold text-lg sm:text-xl text-[#3A506B] dark:text-zinc-100 leading-snug">
                     {exp.role}
